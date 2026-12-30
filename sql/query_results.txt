@@ -1,0 +1,76 @@
+Overview
+employees | exits | attrition_pct
+1400 | 210 | 15.0
+
+Quality checks
+records | unique_ids | invalid_rows
+1400 | 1400 | 0
+
+Department
+Department | employees | exits | attrition_pct
+Sales | 349 | 55 | 15.76
+Operations | 223 | 35 | 15.7
+Research & Development | 480 | 73 | 15.21
+Human Resources | 99 | 14 | 14.14
+IT | 249 | 33 | 13.25
+
+TenureBand
+TenureBand | employees | exits | attrition_pct
+Under 2 | 350 | 105 | 30.0
+2+ years | 1050 | 105 | 10.0
+
+JobSatisfaction
+JobSatisfaction | employees | exits | attrition_pct
+2 | 296 | 68 | 22.97
+1 | 217 | 48 | 22.12
+3 | 465 | 64 | 13.76
+4 | 422 | 30 | 7.11
+
+Overtime
+Overtime | employees | exits | attrition_pct
+Yes | 396 | 79 | 19.95
+No | 1004 | 131 | 13.05
+
+WorkLifeBalance
+WorkLifeBalance | employees | exits | attrition_pct
+1 | 356 | 62 | 17.42
+3 | 326 | 47 | 14.42
+4 | 377 | 54 | 14.32
+2 | 341 | 47 | 13.78
+
+JobRole
+JobRole | employees | exits | attrition_pct
+Sales Representative | 167 | 32 | 19.16
+Research Manager | 165 | 30 | 18.18
+HR Specialist | 55 | 9 | 16.36
+Operations Manager | 106 | 17 | 16.04
+Software Engineer | 116 | 18 | 15.52
+Operations Analyst | 117 | 18 | 15.38
+Research Scientist | 158 | 22 | 13.92
+Laboratory Technician | 157 | 21 | 13.38
+Sales Executive | 182 | 23 | 12.64
+HR Manager | 44 | 5 | 11.36
+IT Support | 133 | 15 | 11.28
+
+Salary bands
+salary_band | employees | exits | attrition_pct
+Under 5000 | 179 | 35 | 19.55
+5000-9999 | 901 | 139 | 15.43
+10000+ | 320 | 36 | 11.25
+
+Tenure risk ratio
+rate_ratio
+3.0
+
+Department and tenure
+Department | TenureBand | employees | exits | attrition_pct
+Human Resources | 2+ years | 73 | 10 | 13.7
+Human Resources | Under 2 | 26 | 4 | 15.38
+IT | 2+ years | 177 | 18 | 10.17
+IT | Under 2 | 72 | 15 | 20.83
+Operations | 2+ years | 166 | 18 | 10.84
+Operations | Under 2 | 57 | 17 | 29.82
+Research & Development | 2+ years | 369 | 33 | 8.94
+Research & Development | Under 2 | 111 | 40 | 36.04
+Sales | 2+ years | 265 | 26 | 9.81
+Sales | Under 2 | 84 | 29 | 34.52

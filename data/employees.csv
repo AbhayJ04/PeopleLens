@@ -1,0 +1,1401 @@
+EmployeeID,Department,JobRole,Age,TenureYears,TenureBand,JobSatisfaction,WorkLifeBalance,Overtime,MonthlyIncome,Attrition
+1217,Operations,Operations Analyst,32,5,2+ years,2,1,No,8600,No
+41,Sales,Sales Executive,34,1,Under 2,4,1,No,3600,No
+1120,Sales,Sales Executive,32,7,2+ years,1,4,No,5400,No
+277,Sales,Sales Representative,58,0,Under 2,4,1,Yes,4900,Yes
+591,Research & Development,Research Manager,58,11,2+ years,4,4,No,8600,No
+1391,Research & Development,Research Scientist,49,20,2+ years,2,2,No,11400,No
+305,Sales,Sales Executive,56,0,Under 2,3,2,No,6300,No
+1004,IT,Software Engineer,35,12,2+ years,4,4,Yes,8600,No
+1197,IT,Software Engineer,43,5,2+ years,3,3,Yes,5300,No
+219,Operations,Operations Manager,57,1,Under 2,2,2,No,7300,Yes
+1335,IT,IT Support,41,5,2+ years,3,4,Yes,4800,No
+303,Research & Development,Laboratory Technician,32,0,Under 2,2,2,No,5100,No
+1079,IT,IT Support,59,18,2+ years,4,4,No,7900,No
+561,Research & Development,Research Manager,45,15,2+ years,3,1,No,10800,No
+215,Research & Development,Research Manager,25,1,Under 2,3,4,Yes,6200,Yes
+465,Research & Development,Research Scientist,47,5,2+ years,3,2,No,8400,No
+711,Human Resources,HR Specialist,51,6,2+ years,1,4,No,7800,No
+135,IT,Software Engineer,30,0,Under 2,3,2,No,4800,No
+390,Research & Development,Research Scientist,42,17,2+ years,1,1,Yes,11200,No
+12,Research & Development,Research Manager,29,1,Under 2,4,4,No,9800,No
+572,IT,IT Support,47,17,2+ years,4,4,No,10700,No
+1301,Research & Development,Research Manager,43,7,2+ years,4,3,No,7300,No
+419,Human Resources,HR Manager,33,14,2+ years,1,3,No,11300,No
+249,Research & Development,Research Scientist,57,1,Under 2,4,3,No,4900,No
+431,Research & Development,Laboratory Technician,50,11,2+ years,2,1,No,8000,No
+1283,Operations,Operations Analyst,26,5,2+ years,4,1,Yes,4900,No
+945,Research & Development,Research Manager,35,8,2+ years,4,3,No,11100,No
+151,Sales,Sales Executive,41,1,Under 2,3,2,No,3200,No
+125,Operations,Operations Analyst,42,1,Under 2,4,3,No,6600,No
+506,Sales,Sales Executive,49,20,2+ years,3,1,No,11100,No
+1056,IT,Software Engineer,60,17,2+ years,4,1,No,9000,No
+760,Human Resources,HR Specialist,58,11,2+ years,2,3,No,6200,No
+487,Research & Development,Research Scientist,38,12,2+ years,4,1,Yes,9200,No
+915,Operations,Operations Manager,41,19,2+ years,2,3,No,13900,No
+60,IT,Software Engineer,39,1,Under 2,3,3,No,5000,No
+1184,Research & Development,Laboratory Technician,36,7,2+ years,3,1,No,9300,No
+1090,Sales,Sales Representative,35,14,2+ years,4,2,Yes,8200,No
+1280,Research & Development,Research Scientist,32,14,2+ years,1,1,No,10000,No
+830,Sales,Sales Executive,45,4,2+ years,4,4,No,3600,No
+1048,Sales,Sales Executive,24,3,2+ years,4,2,No,6500,No
+843,IT,IT Support,37,11,2+ years,2,1,No,8200,No
+932,Research & Development,Research Manager,46,17,2+ years,2,2,Yes,13300,No
+282,Sales,Sales Representative,56,1,Under 2,3,1,Yes,2900,Yes
+670,Research & Development,Research Manager,36,15,2+ years,3,2,No,13700,No
+133,Research & Development,Laboratory Technician,28,1,Under 2,1,3,Yes,3500,Yes
+536,Operations,Operations Analyst,60,17,2+ years,4,4,No,10400,No
+164,Sales,Sales Executive,43,1,Under 2,3,3,No,5300,No
+961,Research & Development,Research Scientist,30,7,2+ years,3,3,No,5100,No
+1352,Human Resources,HR Manager,38,12,2+ years,1,3,No,11600,No
+470,Research & Development,Research Manager,56,19,2+ years,3,1,No,12900,No
+774,Operations,Operations Manager,42,20,2+ years,1,4,No,12200,No
+519,Sales,Sales Representative,53,20,2+ years,3,2,No,8000,No
+1279,Human Resources,HR Specialist,58,20,2+ years,3,1,Yes,11500,No
+796,Sales,Sales Representative,44,19,2+ years,1,1,No,10400,No
+633,Operations,Operations Analyst,59,11,2+ years,1,1,No,8100,No
+736,Sales,Sales Representative,55,15,2+ years,2,1,No,7200,No
+1173,Operations,Operations Manager,46,4,2+ years,2,4,No,11500,No
+306,Operations,Operations Manager,25,0,Under 2,3,3,No,9600,No
+763,IT,Software Engineer,57,12,2+ years,2,2,No,8700,No
+673,IT,IT Support,28,9,2+ years,4,2,Yes,5800,No
+1356,Sales,Sales Representative,26,4,2+ years,4,1,No,8400,No
+1062,Research & Development,Research Scientist,39,3,2+ years,3,4,No,5200,No
+143,IT,IT Support,50,0,Under 2,3,2,No,5900,No
+1033,Research & Development,Research Manager,50,9,2+ years,2,1,No,7900,No
+630,Sales,Sales Executive,44,15,2+ years,3,3,Yes,8900,No
+852,Research & Development,Research Scientist,49,20,2+ years,4,4,No,10200,No
+912,Sales,Sales Representative,56,7,2+ years,3,4,No,7300,No
+1232,Sales,Sales Representative,53,12,2+ years,4,4,Yes,6600,No
+297,Research & Development,Research Manager,59,0,Under 2,1,3,No,8200,No
+1218,IT,IT Support,39,17,2+ years,3,1,Yes,7600,No
+622,IT,Software Engineer,44,17,2+ years,2,1,No,11600,Yes
+1085,Operations,Operations Analyst,42,7,2+ years,1,1,No,7100,No
+839,Research & Development,Laboratory Technician,41,3,2+ years,4,1,No,6900,No
+1201,Sales,Sales Executive,28,2,2+ years,3,4,No,5900,No
+113,Human Resources,HR Manager,36,1,Under 2,4,1,No,7600,No
+819,Sales,Sales Executive,31,6,2+ years,4,4,No,4200,No
+1086,Sales,Sales Executive,44,9,2+ years,3,1,Yes,9600,Yes
+251,Operations,Operations Analyst,35,1,Under 2,3,3,No,3900,No
+626,Sales,Sales Representative,41,14,2+ years,4,1,Yes,7400,No
+826,IT,Software Engineer,50,5,2+ years,2,3,No,8000,No
+1277,Operations,Operations Analyst,43,15,2+ years,3,4,No,8000,No
+175,IT,Software Engineer,30,0,Under 2,3,2,No,4000,No
+919,Human Resources,HR Manager,48,17,2+ years,2,1,No,14500,No
+669,IT,Software Engineer,37,15,2+ years,4,1,Yes,8600,No
+797,Sales,Sales Representative,35,3,2+ years,3,2,No,4900,No
+307,Sales,Sales Executive,45,1,Under 2,2,2,No,6400,No
+1080,Sales,Sales Executive,46,20,2+ years,4,3,No,11000,No
+1204,IT,IT Support,35,15,2+ years,3,1,No,11300,No
+392,Operations,Operations Analyst,59,12,2+ years,1,2,No,6500,Yes
+708,Research & Development,Laboratory Technician,50,20,2+ years,3,3,No,11300,No
+179,IT,Software Engineer,44,0,Under 2,4,1,No,6700,No
+141,Research & Development,Research Manager,58,0,Under 2,1,3,No,8200,Yes
+1117,Sales,Sales Executive,39,17,2+ years,4,4,Yes,9600,No
+933,Research & Development,Laboratory Technician,35,9,2+ years,2,4,No,8200,No
+592,Research & Development,Research Scientist,54,6,2+ years,1,4,Yes,5600,No
+820,IT,Software Engineer,54,15,2+ years,1,1,Yes,10200,No
+744,Sales,Sales Representative,25,2,2+ years,4,2,No,7100,No
+223,IT,Software Engineer,56,1,Under 2,3,4,Yes,5700,Yes
+499,Research & Development,Research Scientist,37,15,2+ years,3,1,No,10200,No
+647,Research & Development,Research Scientist,39,10,2+ years,2,2,Yes,7300,No
+8,Research & Development,Research Manager,31,1,Under 2,4,1,No,7800,No
+1379,Sales,Sales Executive,56,2,2+ years,3,3,No,6400,No
+614,Research & Development,Research Scientist,39,16,2+ years,4,4,No,11200,No
+890,Human Resources,HR Manager,48,10,2+ years,3,4,No,9300,No
+1310,Research & Development,Research Scientist,26,2,2+ years,2,4,No,6100,No
+114,IT,Software Engineer,40,1,Under 2,4,1,No,3100,No
+427,Operations,Operations Manager,43,8,2+ years,4,2,No,11800,No
+871,Operations,Operations Manager,59,15,2+ years,4,3,No,13300,No
+563,Research & Development,Research Scientist,39,5,2+ years,2,3,Yes,6000,No
+64,Operations,Operations Manager,38,1,Under 2,3,2,No,9700,No
+1137,IT,IT Support,38,9,2+ years,3,4,No,7700,No
+26,Sales,Sales Executive,36,1,Under 2,1,2,Yes,6400,Yes
+1363,Operations,Operations Analyst,55,9,2+ years,4,1,Yes,7200,No
+918,Operations,Operations Manager,47,17,2+ years,4,3,Yes,14100,Yes
+1378,Sales,Sales Representative,40,11,2+ years,3,3,No,9200,Yes
+1366,IT,IT Support,38,13,2+ years,4,3,No,8500,No
+343,Research & Development,Research Scientist,57,0,Under 2,3,2,Yes,7500,No
+1001,IT,IT Support,44,12,2+ years,2,4,No,10400,No
+1322,Sales,Sales Representative,49,15,2+ years,1,4,No,10200,No
+436,Sales,Sales Executive,45,6,2+ years,4,2,No,5900,No
+955,Sales,Sales Executive,52,6,2+ years,3,4,No,6700,No
+745,Research & Development,Laboratory Technician,35,16,2+ years,4,1,Yes,7000,No
+779,IT,IT Support,33,8,2+ years,1,3,Yes,9300,No
+1225,Operations,Operations Analyst,36,10,2+ years,4,4,No,9800,Yes
+168,Research & Development,Research Manager,54,0,Under 2,1,4,No,10500,No
+966,Research & Development,Research Scientist,40,15,2+ years,1,1,No,8600,No
+355,Sales,Sales Executive,56,15,2+ years,1,1,No,7400,No
+1195,Research & Development,Research Manager,39,5,2+ years,2,4,No,7400,No
+1258,Human Resources,HR Specialist,37,19,2+ years,4,1,No,11200,No
+1288,IT,IT Support,44,18,2+ years,3,4,No,11100,No
+48,Operations,Operations Analyst,48,0,Under 2,3,2,Yes,6800,Yes
+1060,IT,IT Support,58,9,2+ years,3,1,Yes,6500,No
+812,Research & Development,Research Manager,60,18,2+ years,3,1,No,11700,No
+493,IT,Software Engineer,39,7,2+ years,3,4,Yes,7000,No
+733,Research & Development,Laboratory Technician,42,4,2+ years,3,3,No,4900,No
+838,IT,IT Support,42,8,2+ years,2,4,No,9000,No
+421,Sales,Sales Executive,47,16,2+ years,4,3,Yes,8200,No
+1220,Research & Development,Laboratory Technician,40,18,2+ years,4,3,No,9600,No
+824,IT,Software Engineer,41,18,2+ years,2,2,No,8000,No
+1254,Research & Development,Research Manager,57,14,2+ years,2,4,No,12700,No
+435,Human Resources,HR Specialist,40,17,2+ years,4,3,No,9300,No
+943,Sales,Sales Executive,38,5,2+ years,3,1,No,6700,No
+709,Research & Development,Laboratory Technician,48,7,2+ years,3,2,No,5600,No
+237,Research & Development,Research Manager,49,1,Under 2,4,1,No,7900,Yes
+732,Operations,Operations Manager,35,6,2+ years,3,2,No,9500,No
+1110,Research & Development,Research Scientist,40,16,2+ years,3,3,No,8300,No
+284,Operations,Operations Manager,38,0,Under 2,2,3,No,6100,Yes
+1152,Sales,Sales Executive,58,13,2+ years,4,1,No,6800,No
+728,Research & Development,Research Manager,38,5,2+ years,2,4,No,11600,Yes
+17,Research & Development,Research Scientist,52,0,Under 2,3,1,No,3400,No
+1369,Research & Development,Research Scientist,53,6,2+ years,1,2,No,4200,Yes
+254,Operations,Operations Analyst,30,0,Under 2,1,2,No,5200,No
+468,Human Resources,HR Manager,57,14,2+ years,4,1,No,9900,No
+771,Sales,Sales Representative,47,17,2+ years,4,1,No,7700,No
+308,Operations,Operations Analyst,44,1,Under 2,3,4,No,3700,No
+505,Operations,Operations Analyst,24,6,2+ years,2,3,No,5100,No
+6,Research & Development,Laboratory Technician,35,1,Under 2,3,1,Yes,3400,Yes
+458,Research & Development,Research Scientist,54,12,2+ years,3,1,Yes,5700,No
+677,IT,IT Support,42,2,2+ years,4,2,No,6900,No
+967,Research & Development,Research Scientist,58,20,2+ years,3,2,No,10200,No
+1036,Research & Development,Research Scientist,29,11,2+ years,3,4,Yes,9000,Yes
+657,Sales,Sales Representative,46,18,2+ years,1,2,No,7400,No
+958,Operations,Operations Analyst,53,19,2+ years,3,1,No,11300,No
+378,Sales,Sales Executive,40,14,2+ years,3,1,No,6300,No
+1006,Operations,Operations Analyst,40,13,2+ years,1,1,Yes,7700,No
+217,IT,Software Engineer,53,1,Under 2,4,2,No,5400,No
+600,Sales,Sales Representative,38,6,2+ years,4,1,Yes,8600,No
+882,Sales,Sales Executive,55,11,2+ years,4,2,No,5600,No
+430,Research & Development,Research Manager,34,16,2+ years,2,4,No,12700,No
+1400,Human Resources,HR Manager,45,5,2+ years,4,1,Yes,10100,No
+1143,Operations,Operations Analyst,41,18,2+ years,3,1,No,8600,No
+787,Research & Development,Research Manager,51,12,2+ years,3,3,No,13000,No
+105,Operations,Operations Analyst,59,0,Under 2,3,2,No,3100,Yes
+109,Operations,Operations Manager,45,1,Under 2,1,4,No,7000,No
+861,Operations,Operations Manager,37,17,2+ years,4,1,No,14800,Yes
+1182,Human Resources,HR Manager,45,14,2+ years,2,2,No,10400,No
+530,Operations,Operations Analyst,36,8,2+ years,3,4,No,7900,No
+776,Research & Development,Research Manager,42,11,2+ years,3,3,No,9000,No
+204,Sales,Sales Representative,41,0,Under 2,3,4,No,3000,No
+1192,IT,IT Support,41,5,2+ years,3,1,Yes,4400,No
+729,IT,Software Engineer,36,18,2+ years,2,2,No,7700,No
+10,IT,IT Support,57,1,Under 2,2,2,No,4500,No
+473,Sales,Sales Representative,45,9,2+ years,1,3,No,5700,No
+1263,Sales,Sales Representative,42,4,2+ years,2,4,No,4900,No
+121,Research & Development,Research Scientist,39,0,Under 2,4,4,No,7500,No
+682,Research & Development,Research Manager,43,5,2+ years,4,3,No,7100,No
+377,Research & Development,Research Scientist,35,16,2+ years,1,2,Yes,7700,No
+287,IT,Software Engineer,42,0,Under 2,3,4,No,6800,No
+262,IT,Software Engineer,43,1,Under 2,3,2,Yes,5000,No
+416,Research & Development,Research Scientist,30,2,2+ years,4,4,Yes,7700,No
+409,Research & Development,Laboratory Technician,46,14,2+ years,3,4,Yes,8300,No
+3,IT,Software Engineer,21,1,Under 2,2,3,No,6200,No
+1371,Operations,Operations Analyst,33,14,2+ years,3,4,No,7800,No
+908,Research & Development,Laboratory Technician,59,20,2+ years,1,1,Yes,9200,No
+475,Operations,Operations Manager,35,14,2+ years,2,2,No,9500,No
+800,Research & Development,Research Manager,49,2,2+ years,2,3,No,6700,Yes
+534,Research & Development,Research Manager,29,3,2+ years,4,1,Yes,10700,No
+344,Human Resources,HR Manager,30,1,Under 2,3,2,No,9400,No
+1070,IT,IT Support,40,11,2+ years,3,2,No,8500,No
+806,IT,IT Support,46,9,2+ years,1,1,Yes,5900,No
+1325,Human Resources,HR Specialist,50,20,2+ years,4,1,No,11000,No
+269,Sales,Sales Representative,35,1,Under 2,2,4,Yes,3900,Yes
+362,Research & Development,Research Manager,33,12,2+ years,2,1,No,9100,No
+1313,Research & Development,Laboratory Technician,34,16,2+ years,3,3,Yes,7900,No
+261,Operations,Operations Manager,22,1,Under 2,3,2,No,9600,No
+982,Sales,Sales Executive,42,20,2+ years,3,2,Yes,8700,No
+723,IT,Software Engineer,56,15,2+ years,4,2,No,8100,No
+921,IT,Software Engineer,49,2,2+ years,2,2,No,7200,No
+701,IT,IT Support,60,4,2+ years,4,4,Yes,6200,No
+1011,Research & Development,Research Manager,57,15,2+ years,4,2,No,14200,No
+525,Research & Development,Research Scientist,38,9,2+ years,1,3,Yes,7800,No
+1342,Human Resources,HR Specialist,37,14,2+ years,1,1,No,6900,Yes
+596,Research & Development,Research Scientist,42,11,2+ years,2,1,No,7300,No
+14,Research & Development,Research Manager,28,1,Under 2,3,1,No,10200,No
+526,Human Resources,HR Manager,30,5,2+ years,3,4,No,10700,No
+598,Operations,Operations Manager,42,20,2+ years,4,4,No,11400,No
+631,Sales,Sales Executive,45,13,2+ years,3,4,No,7800,No
+904,Human Resources,HR Specialist,36,4,2+ years,1,3,No,7600,No
+134,IT,Software Engineer,29,0,Under 2,1,3,Yes,3100,Yes
+753,IT,Software Engineer,34,14,2+ years,4,1,No,6200,No
+411,IT,IT Support,59,15,2+ years,4,2,No,10700,No
+1155,Research & Development,Research Scientist,36,14,2+ years,1,1,No,9000,No
+396,Research & Development,Research Manager,54,11,2+ years,1,1,No,8600,No
+218,Research & Development,Laboratory Technician,24,0,Under 2,2,2,Yes,5600,Yes
+559,IT,IT Support,47,19,2+ years,4,4,No,12100,Yes
+517,Sales,Sales Executive,54,20,2+ years,4,3,Yes,11000,No
+393,Operations,Operations Manager,52,13,2+ years,4,3,No,13700,No
+880,Research & Development,Research Scientist,56,16,2+ years,4,4,Yes,8200,No
+576,Sales,Sales Executive,26,2,2+ years,1,2,No,4400,No
+490,Research & Development,Research Scientist,45,19,2+ years,2,2,No,10100,No
+127,IT,IT Support,37,0,Under 2,2,1,No,5500,No
+1146,Research & Development,Research Scientist,54,11,2+ years,2,1,No,7900,No
+155,Research & Development,Research Scientist,28,0,Under 2,4,3,Yes,6600,Yes
+91,Sales,Sales Representative,59,0,Under 2,2,4,No,4900,Yes
+403,Research & Development,Research Manager,49,4,2+ years,2,4,No,7900,No
+1347,Sales,Sales Executive,26,7,2+ years,3,2,Yes,6000,No
+1045,Research & Development,Research Scientist,55,16,2+ years,3,1,Yes,10200,No
+974,Operations,Operations Manager,48,16,2+ years,2,3,No,9800,No
+868,Operations,Operations Manager,45,3,2+ years,3,2,Yes,9300,No
+1141,Operations,Operations Analyst,49,15,2+ years,3,2,No,9700,No
+842,Research & Development,Research Manager,49,7,2+ years,3,4,Yes,10200,No
+51,Research & Development,Laboratory Technician,40,1,Under 2,3,2,No,7200,No
+679,IT,IT Support,42,15,2+ years,4,1,No,10900,No
+667,Operations,Operations Analyst,39,3,2+ years,1,2,Yes,7000,No
+529,Research & Development,Research Manager,26,7,2+ years,3,4,No,9600,No
+896,Sales,Sales Executive,32,5,2+ years,3,1,No,4500,No
+624,Operations,Operations Analyst,51,9,2+ years,4,1,No,7300,No
+538,Sales,Sales Executive,45,2,2+ years,3,1,No,5600,No
+1206,IT,IT Support,37,15,2+ years,1,2,No,10300,No
+1331,Sales,Sales Representative,38,17,2+ years,1,4,No,10200,No
+1089,IT,IT Support,42,13,2+ years,3,4,No,6700,No
+1353,Sales,Sales Representative,40,7,2+ years,4,1,No,7600,Yes
+1231,Sales,Sales Representative,35,5,2+ years,4,4,No,6500,No
+594,Research & Development,Laboratory Technician,34,3,2+ years,2,1,No,6500,No
+18,Operations,Operations Analyst,26,1,Under 2,2,2,No,6700,Yes
+1315,Research & Development,Research Scientist,36,11,2+ years,1,1,Yes,9400,Yes
+632,Sales,Sales Executive,32,13,2+ years,2,1,Yes,7100,No
+555,Research & Development,Research Scientist,49,10,2+ years,2,1,No,9600,Yes
+756,Sales,Sales Representative,60,17,2+ years,3,1,No,9800,No
+1321,Sales,Sales Representative,55,19,2+ years,2,3,Yes,11900,No
+1222,Operations,Operations Analyst,38,20,2+ years,3,4,Yes,10200,No
+903,Research & Development,Research Scientist,52,15,2+ years,1,4,No,10000,No
+1285,IT,Software Engineer,38,19,2+ years,4,1,Yes,7800,No
+494,Research & Development,Research Scientist,29,11,2+ years,2,4,No,8200,No
+603,Research & Development,Research Manager,56,19,2+ years,2,4,Yes,11800,No
+310,Sales,Sales Representative,46,0,Under 2,2,2,No,7300,Yes
+88,IT,Software Engineer,47,1,Under 2,1,2,Yes,7000,Yes
+245,Research & Development,Laboratory Technician,50,1,Under 2,4,2,No,4300,No
+1308,Research & Development,Research Manager,44,16,2+ years,1,3,No,14500,No
+243,Operations,Operations Manager,46,0,Under 2,4,1,No,7000,No
+1136,IT,Software Engineer,41,6,2+ years,3,2,No,7100,No
+703,IT,Software Engineer,58,14,2+ years,2,1,Yes,10900,No
+837,Research & Development,Research Manager,51,12,2+ years,2,1,No,12700,No
+855,Research & Development,Research Manager,57,16,2+ years,2,4,No,10200,No
+386,Operations,Operations Analyst,42,10,2+ years,1,4,No,5900,No
+76,Sales,Sales Representative,58,1,Under 2,3,4,No,5400,No
+884,Sales,Sales Executive,47,17,2+ years,1,3,No,10100,No
+128,Sales,Sales Executive,35,0,Under 2,3,3,No,6300,No
+144,IT,IT Support,30,1,Under 2,3,3,No,3300,No
+883,Research & Development,Research Manager,51,10,2+ years,2,4,No,11900,No
+1382,Sales,Sales Executive,23,3,2+ years,2,4,No,3800,No
+877,Research & Development,Research Manager,32,14,2+ years,4,2,Yes,11000,No
+273,Sales,Sales Executive,33,1,Under 2,2,1,Yes,6700,Yes
+690,Sales,Sales Representative,45,5,2+ years,1,1,Yes,6000,No
+1312,Operations,Operations Manager,33,14,2+ years,3,3,No,10100,No
+780,Operations,Operations Manager,43,8,2+ years,4,2,No,9800,No
+302,Operations,Operations Manager,42,1,Under 2,4,4,No,8500,Yes
+1094,Human Resources,HR Manager,29,6,2+ years,4,1,Yes,11600,No
+1171,Sales,Sales Executive,41,15,2+ years,3,1,Yes,8800,Yes
+52,IT,IT Support,59,1,Under 2,2,4,No,6600,No
+1028,Research & Development,Research Manager,55,15,2+ years,3,4,No,11900,No
+1200,Sales,Sales Representative,40,15,2+ years,3,2,No,6400,No
+413,Sales,Sales Executive,49,3,2+ years,3,2,Yes,4600,No
+174,Operations,Operations Analyst,39,1,Under 2,2,2,Yes,6900,No
+792,Research & Development,Research Manager,49,3,2+ years,3,3,Yes,7600,Yes
+1156,Research & Development,Laboratory Technician,27,9,2+ years,1,3,No,8800,No
+587,Research & Development,Laboratory Technician,44,9,2+ years,3,3,Yes,6400,No
+1399,Research & Development,Laboratory Technician,35,14,2+ years,3,2,No,8900,No
+986,Sales,Sales Representative,39,15,2+ years,3,3,Yes,7100,No
+1096,Sales,Sales Representative,42,4,2+ years,1,1,Yes,5800,No
+1119,Research & Development,Research Manager,44,20,2+ years,3,1,No,11700,No
+325,Research & Development,Research Manager,50,1,Under 2,2,3,Yes,9800,No
+104,Human Resources,HR Manager,38,0,Under 2,3,3,No,9500,No
+623,Research & Development,Laboratory Technician,48,3,2+ years,4,3,No,4300,No
+161,Human Resources,HR Specialist,30,0,Under 2,4,3,No,3300,No
+1031,Research & Development,Research Scientist,44,17,2+ years,1,4,No,8300,No
+1239,Research & Development,Research Manager,58,2,2+ years,3,2,Yes,7200,No
+28,Research & Development,Laboratory Technician,21,0,Under 2,4,1,Yes,4700,No
+1049,IT,Software Engineer,46,16,2+ years,1,1,Yes,8700,No
+1016,Sales,Sales Representative,45,8,2+ years,3,2,No,7700,No
+44,Sales,Sales Executive,35,0,Under 2,3,1,No,6300,No
+479,Operations,Operations Analyst,55,9,2+ years,2,3,No,6000,No
+1337,Operations,Operations Manager,45,13,2+ years,4,4,No,9000,No
+448,Sales,Sales Executive,34,6,2+ years,2,1,No,7100,No
+388,Research & Development,Research Manager,47,7,2+ years,2,3,No,7600,No
+1190,Sales,Sales Executive,47,3,2+ years,1,3,Yes,3300,No
+313,Research & Development,Research Scientist,40,1,Under 2,4,4,No,3700,No
+162,Sales,Sales Executive,25,0,Under 2,2,2,No,6500,No
+973,IT,IT Support,48,10,2+ years,4,2,No,7200,No
+876,Research & Development,Research Scientist,36,6,2+ years,2,3,No,7500,No
+940,IT,IT Support,56,6,2+ years,3,3,Yes,8300,No
+240,Research & Development,Research Scientist,56,1,Under 2,1,2,Yes,6100,Yes
+483,IT,Software Engineer,57,18,2+ years,1,4,Yes,8800,No
+401,Research & Development,Research Scientist,27,5,2+ years,4,2,Yes,6200,No
+78,Sales,Sales Representative,37,1,Under 2,2,2,No,5000,No
+713,Sales,Sales Representative,43,17,2+ years,4,2,No,11400,No
+648,Human Resources,HR Specialist,49,9,2+ years,3,2,No,8700,No
+805,Research & Development,Laboratory Technician,40,3,2+ years,4,3,No,7900,No
+80,IT,Software Engineer,22,1,Under 2,3,4,No,5200,Yes
+969,Operations,Operations Analyst,55,9,2+ years,3,4,No,4800,No
+140,Operations,Operations Analyst,49,1,Under 2,3,4,No,3400,Yes
+635,Research & Development,Research Manager,42,18,2+ years,1,2,Yes,12400,No
+997,Research & Development,Research Scientist,35,16,2+ years,2,2,No,9200,No
+438,Research & Development,Research Manager,44,20,2+ years,3,1,No,11700,Yes
+1144,Sales,Sales Executive,48,6,2+ years,3,1,No,7100,No
+653,Human Resources,HR Manager,52,20,2+ years,3,1,No,11000,No
+740,Sales,Sales Representative,49,14,2+ years,4,4,Yes,8900,No
+1300,Sales,Sales Executive,29,5,2+ years,2,4,No,6000,Yes
+862,Research & Development,Laboratory Technician,27,4,2+ years,4,4,No,4700,No
+954,Research & Development,Laboratory Technician,50,20,2+ years,2,4,No,12700,No
+1343,IT,Software Engineer,42,17,2+ years,4,4,No,7800,No
+368,Research & Development,Research Scientist,26,3,2+ years,4,2,No,5200,No
+81,Sales,Sales Representative,54,0,Under 2,2,3,No,6000,Yes
+1256,Sales,Sales Executive,40,6,2+ years,3,4,No,6700,Yes
+1235,Sales,Sales Executive,32,2,2+ years,4,4,Yes,4200,No
+946,IT,Software Engineer,52,4,2+ years,1,4,No,7200,Yes
+716,Research & Development,Research Manager,43,4,2+ years,3,3,No,6600,No
+989,IT,IT Support,37,12,2+ years,4,2,Yes,6100,No
+610,Operations,Operations Manager,29,8,2+ years,3,1,No,12200,Yes
+1112,IT,Software Engineer,55,7,2+ years,4,1,No,4700,No
+1191,Operations,Operations Analyst,39,2,2+ years,2,4,Yes,6200,No
+580,IT,IT Support,47,12,2+ years,4,4,No,10100,No
+334,IT,Software Engineer,21,1,Under 2,3,4,No,6500,No
+651,Sales,Sales Representative,54,8,2+ years,4,1,Yes,7200,No
+56,Research & Development,Laboratory Technician,27,0,Under 2,1,1,No,4300,Yes
+938,Human Resources,HR Manager,58,6,2+ years,4,4,No,9900,No
+569,IT,IT Support,45,17,2+ years,4,1,No,9900,No
+1101,Research & Development,Laboratory Technician,48,2,2+ years,2,2,No,6000,No
+110,Research & Development,Research Scientist,49,0,Under 2,1,3,No,6800,No
+158,Research & Development,Research Scientist,41,1,Under 2,2,4,Yes,6500,No
+655,IT,IT Support,40,3,2+ years,2,4,No,7100,Yes
+1026,Research & Development,Research Manager,54,8,2+ years,3,4,Yes,7800,No
+478,Sales,Sales Representative,48,6,2+ years,1,3,No,9000,No
+484,Research & Development,Research Manager,28,7,2+ years,4,3,Yes,9700,No
+689,Research & Development,Laboratory Technician,33,8,2+ years,2,3,No,5800,No
+1216,Sales,Sales Representative,41,13,2+ years,4,4,No,8800,No
+1317,IT,IT Support,58,18,2+ years,3,2,No,8300,No
+338,Operations,Operations Analyst,38,0,Under 2,4,3,Yes,5500,No
+1373,Operations,Operations Analyst,48,12,2+ years,4,3,No,5800,No
+1228,Research & Development,Research Manager,36,3,2+ years,3,1,No,10900,No
+766,Operations,Operations Manager,29,8,2+ years,2,1,No,8700,Yes
+1030,Human Resources,HR Specialist,50,20,2+ years,4,4,Yes,12100,Yes
+683,Research & Development,Research Scientist,41,4,2+ years,3,2,No,7800,No
+646,Research & Development,Laboratory Technician,50,6,2+ years,4,3,No,6500,No
+106,Research & Development,Research Manager,39,1,Under 2,2,3,No,8200,No
+272,Sales,Sales Executive,33,1,Under 2,3,1,No,6700,No
+471,Operations,Operations Analyst,48,19,2+ years,2,4,No,9300,No
+564,Research & Development,Research Manager,43,12,2+ years,3,4,No,11700,No
+205,Research & Development,Laboratory Technician,32,1,Under 2,4,2,No,6900,No
+341,Sales,Sales Executive,48,1,Under 2,1,3,No,6700,No
+167,Research & Development,Research Manager,42,1,Under 2,3,1,No,6400,Yes
+950,IT,Software Engineer,50,19,2+ years,3,1,No,8400,No
+814,Sales,Sales Representative,54,20,2+ years,3,2,Yes,10800,No
+238,IT,Software Engineer,38,0,Under 2,2,3,No,3400,Yes
+957,Human Resources,HR Specialist,32,7,2+ years,4,3,No,5900,No
+1249,Operations,Operations Analyst,33,8,2+ years,2,4,No,8400,No
+981,Sales,Sales Executive,47,14,2+ years,1,3,No,10700,No
+376,Research & Development,Research Manager,60,7,2+ years,1,4,No,11800,No
+1332,Research & Development,Research Manager,53,7,2+ years,4,3,No,8300,No
+214,Operations,Operations Manager,22,1,Under 2,3,4,No,10200,No
+1267,Research & Development,Research Scientist,57,9,2+ years,1,2,Yes,5600,Yes
+1052,Research & Development,Research Manager,35,5,2+ years,4,3,No,8500,No
+656,Sales,Sales Representative,38,11,2+ years,3,1,No,9100,No
+181,Sales,Sales Executive,47,0,Under 2,4,3,No,5700,Yes
+321,Research & Development,Research Manager,55,0,Under 2,3,4,Yes,6900,Yes
+65,Sales,Sales Executive,50,1,Under 2,3,4,No,7100,Yes
+513,Operations,Operations Analyst,37,16,2+ years,3,3,No,11600,No
+1127,Research & Development,Laboratory Technician,34,14,2+ years,3,2,No,9600,No
+278,Sales,Sales Representative,42,1,Under 2,2,2,No,6800,No
+795,Operations,Operations Manager,41,20,2+ years,3,4,No,11000,No
+907,Research & Development,Research Manager,59,18,2+ years,3,1,No,12300,No
+236,Research & Development,Laboratory Technician,46,1,Under 2,2,4,No,4000,Yes
+972,Sales,Sales Executive,59,19,2+ years,3,3,Yes,8600,Yes
+1359,Operations,Operations Analyst,45,2,2+ years,4,2,No,7500,No
+1194,Research & Development,Research Manager,44,7,2+ years,3,2,No,9700,No
+977,Research & Development,Research Manager,46,16,2+ years,3,3,No,12600,No
+444,Operations,Operations Analyst,43,18,2+ years,2,1,No,10000,Yes
+1316,Research & Development,Laboratory Technician,37,15,2+ years,3,1,Yes,8700,Yes
+688,Research & Development,Research Manager,40,3,2+ years,1,3,Yes,8000,No
+1178,Sales,Sales Representative,53,13,2+ years,3,3,No,7000,No
+777,Human Resources,HR Manager,59,12,2+ years,4,1,No,9000,No
+434,Research & Development,Research Manager,35,3,2+ years,3,2,No,10700,Yes
+90,Operations,Operations Analyst,37,0,Under 2,4,2,No,3800,No
+844,IT,IT Support,51,20,2+ years,1,3,No,10600,Yes
+1038,Research & Development,Laboratory Technician,50,3,2+ years,4,3,No,5700,No
+528,Human Resources,HR Specialist,33,6,2+ years,3,1,No,5400,Yes
+1329,IT,Software Engineer,44,17,2+ years,1,2,No,10900,Yes
+1334,Research & Development,Laboratory Technician,46,11,2+ years,3,4,No,8500,Yes
+928,Research & Development,Laboratory Technician,52,6,2+ years,4,1,No,5000,No
+275,Research & Development,Laboratory Technician,52,1,Under 2,2,3,No,3600,No
+581,Research & Development,Research Manager,57,19,2+ years,2,4,No,14000,Yes
+509,Research & Development,Research Scientist,48,8,2+ years,4,4,No,6500,No
+696,Research & Development,Research Scientist,30,12,2+ years,4,3,No,9500,No
+1046,Sales,Sales Executive,34,10,2+ years,4,2,No,7500,No
+522,IT,Software Engineer,44,18,2+ years,3,3,No,10300,No
+752,IT,Software Engineer,27,7,2+ years,3,2,No,5100,No
+129,Operations,Operations Manager,23,1,Under 2,3,1,Yes,9800,Yes
+650,Sales,Sales Representative,26,8,2+ years,2,4,No,8000,No
+983,Research & Development,Research Scientist,59,20,2+ years,4,3,Yes,12100,No
+518,Research & Development,Laboratory Technician,29,2,2+ years,3,2,No,4300,No
+1188,IT,IT Support,45,12,2+ years,4,1,Yes,7000,No
+1097,Sales,Sales Executive,59,10,2+ years,3,1,No,7800,No
+1138,IT,Software Engineer,58,18,2+ years,2,4,No,9700,No
+1199,IT,Software Engineer,58,9,2+ years,3,4,No,8000,No
+316,Research & Development,Research Scientist,34,0,Under 2,3,4,No,4800,No
+1203,Sales,Sales Representative,36,9,2+ years,1,2,Yes,5100,No
+697,Sales,Sales Executive,46,17,2+ years,3,2,Yes,11100,No
+1181,Operations,Operations Analyst,45,19,2+ years,2,4,Yes,12200,Yes
+331,Research & Development,Research Manager,38,0,Under 2,1,4,No,6500,Yes
+1294,IT,Software Engineer,41,20,2+ years,3,2,No,9700,No
+244,Operations,Operations Analyst,59,1,Under 2,4,1,Yes,5500,Yes
+1167,Human Resources,HR Specialist,34,8,2+ years,3,1,No,4900,No
+1388,Sales,Sales Executive,42,12,2+ years,3,3,No,6800,No
+654,Operations,Operations Manager,29,9,2+ years,3,4,No,12100,No
+38,Research & Development,Research Scientist,23,0,Under 2,1,4,No,5200,Yes
+953,Operations,Operations Analyst,48,8,2+ years,2,4,Yes,4900,No
+668,IT,IT Support,41,13,2+ years,4,1,No,9000,Yes
+19,IT,IT Support,31,0,Under 2,1,4,No,6800,No
+502,Research & Development,Research Scientist,60,5,2+ years,3,1,No,4400,No
+687,IT,Software Engineer,57,18,2+ years,1,3,No,9900,No
+1066,Human Resources,HR Manager,55,8,2+ years,2,1,No,8900,Yes
+439,Operations,Operations Analyst,59,14,2+ years,3,4,Yes,7300,No
+1387,Human Resources,HR Specialist,26,7,2+ years,3,3,No,9300,No
+1233,Research & Development,Laboratory Technician,34,3,2+ years,3,4,Yes,7900,No
+759,Sales,Sales Executive,33,5,2+ years,4,4,No,4200,No
+199,IT,Software Engineer,49,0,Under 2,4,2,No,3500,No
+1278,Sales,Sales Representative,38,17,2+ years,3,3,No,8300,No
+482,IT,IT Support,54,19,2+ years,3,4,No,10900,No
+289,Research & Development,Research Manager,34,0,Under 2,2,3,Yes,6700,Yes
+764,Operations,Operations Analyst,49,4,2+ years,3,4,Yes,5300,No
+196,Human Resources,HR Manager,41,0,Under 2,3,3,Yes,8000,Yes
+4,Research & Development,Research Scientist,45,0,Under 2,2,3,Yes,5400,Yes
+604,Sales,Sales Executive,53,6,2+ years,3,3,No,8200,No
+480,Research & Development,Research Manager,53,18,2+ years,2,3,No,12000,No
+970,IT,IT Support,59,11,2+ years,3,2,Yes,10300,No
+1326,IT,Software Engineer,36,16,2+ years,4,4,No,8900,No
+611,IT,Software Engineer,41,15,2+ years,4,1,No,7000,No
+20,Operations,Operations Manager,46,1,Under 2,4,2,No,9300,No
+190,IT,IT Support,32,1,Under 2,1,3,No,6700,No
+165,Research & Development,Research Manager,26,0,Under 2,1,3,Yes,10400,Yes
+1084,Sales,Sales Representative,51,7,2+ years,4,2,Yes,5200,No
+1103,Sales,Sales Representative,38,11,2+ years,4,4,No,6600,No
+369,Operations,Operations Analyst,59,18,2+ years,3,3,No,11900,No
+317,IT,IT Support,33,0,Under 2,3,2,No,3400,Yes
+9,Sales,Sales Executive,24,1,Under 2,2,2,No,3000,Yes
+274,Operations,Operations Manager,39,0,Under 2,3,2,No,9300,No
+1328,Operations,Operations Analyst,56,5,2+ years,4,1,No,8400,No
+586,Research & Development,Laboratory Technician,41,9,2+ years,2,4,No,5500,No
+34,Operations,Operations Manager,34,0,Under 2,1,1,Yes,6600,Yes
+351,Sales,Sales Representative,53,10,2+ years,2,1,No,9200,No
+790,Human Resources,HR Specialist,36,7,2+ years,4,3,Yes,5600,No
+1299,IT,IT Support,29,9,2+ years,4,2,Yes,6800,Yes
+1287,Research & Development,Research Manager,50,6,2+ years,2,2,No,10700,No
+990,IT,IT Support,55,18,2+ years,4,1,No,8000,No
+74,IT,Software Engineer,42,1,Under 2,3,3,Yes,6200,Yes
+83,IT,IT Support,51,1,Under 2,1,2,Yes,7600,No
+286,Human Resources,HR Specialist,51,0,Under 2,1,4,No,2600,No
+913,IT,Software Engineer,32,14,2+ years,4,1,Yes,7100,No
+271,Research & Development,Research Manager,26,1,Under 2,3,4,No,7300,No
+309,IT,IT Support,46,1,Under 2,2,1,No,6300,No
+126,Operations,Operations Manager,46,0,Under 2,4,2,No,6200,No
+432,Operations,Operations Analyst,43,10,2+ years,3,3,Yes,10000,No
+36,Sales,Sales Representative,29,1,Under 2,4,1,No,3700,No
+226,Human Resources,HR Manager,42,1,Under 2,3,1,Yes,10000,No
+1380,Sales,Sales Executive,50,4,2+ years,2,3,No,5700,No
+762,IT,IT Support,59,20,2+ years,3,4,Yes,9600,No
+984,Human Resources,HR Specialist,57,19,2+ years,4,1,No,10100,No
+370,Sales,Sales Executive,60,6,2+ years,3,4,Yes,7600,No
+337,Sales,Sales Representative,21,1,Under 2,1,2,No,4400,No
+1082,Research & Development,Research Manager,40,11,2+ years,4,2,Yes,9500,No
+1132,Sales,Sales Executive,35,14,2+ years,4,2,No,7600,No
+637,Research & Development,Research Scientist,54,14,2+ years,2,4,No,8700,No
+95,Operations,Operations Manager,41,1,Under 2,3,1,No,6000,No
+116,Research & Development,Research Manager,45,0,Under 2,2,1,No,7500,Yes
+1035,Research & Development,Research Scientist,56,8,2+ years,1,2,No,9500,No
+791,Sales,Sales Executive,44,3,2+ years,4,2,No,5000,No
+1021,Research & Development,Laboratory Technician,26,4,2+ years,4,2,Yes,3900,No
+485,Sales,Sales Executive,58,19,2+ years,1,4,Yes,12000,No
+934,Operations,Operations Analyst,48,16,2+ years,4,3,No,6700,No
+578,IT,IT Support,46,4,2+ years,1,2,Yes,5400,No
+201,Research & Development,Research Scientist,38,0,Under 2,3,3,No,3400,No
+58,IT,IT Support,53,1,Under 2,4,4,No,7200,Yes
+1018,Research & Development,Laboratory Technician,48,9,2+ years,3,4,No,8500,No
+474,Sales,Sales Executive,37,7,2+ years,3,4,Yes,5300,No
+359,Research & Development,Research Manager,41,20,2+ years,2,2,Yes,11600,No
+180,Operations,Operations Analyst,53,1,Under 2,1,2,Yes,6300,No
+257,IT,Software Engineer,21,1,Under 2,4,4,Yes,7500,Yes
+350,Sales,Sales Executive,25,1,Under 2,3,2,No,7600,No
+157,Operations,Operations Manager,41,0,Under 2,3,4,No,10200,No
+15,IT,IT Support,21,1,Under 2,1,4,Yes,6900,Yes
+45,Research & Development,Research Scientist,38,0,Under 2,2,2,No,4800,No
+1215,Research & Development,Research Scientist,48,20,2+ years,3,4,Yes,10200,No
+1126,Research & Development,Research Scientist,51,20,2+ years,3,2,No,12200,No
+825,Operations,Operations Analyst,54,18,2+ years,4,4,No,10800,No
+1123,Research & Development,Research Scientist,50,18,2+ years,4,3,No,11900,No
+1129,Research & Development,Laboratory Technician,46,18,2+ years,3,4,No,10300,No
+453,Research & Development,Laboratory Technician,35,5,2+ years,2,1,No,8100,No
+147,Human Resources,HR Specialist,51,1,Under 2,1,2,Yes,3600,No
+895,IT,Software Engineer,56,7,2+ years,3,1,Yes,7000,No
+772,Research & Development,Research Scientist,53,9,2+ years,1,1,No,5900,No
+892,Research & Development,Research Manager,45,16,2+ years,3,4,Yes,14300,Yes
+248,Research & Development,Research Scientist,36,0,Under 2,2,2,No,4600,No
+1293,Operations,Operations Manager,44,18,2+ years,2,4,Yes,11500,No
+86,Operations,Operations Manager,24,1,Under 2,3,4,No,9700,No
+788,Operations,Operations Analyst,43,16,2+ years,3,2,No,8800,Yes
+398,Research & Development,Research Manager,27,4,2+ years,2,3,Yes,9300,Yes
+39,IT,Software Engineer,48,1,Under 2,2,4,No,3700,No
+235,Sales,Sales Representative,52,1,Under 2,4,2,No,6700,No
+115,Research & Development,Research Manager,36,0,Under 2,2,3,No,8900,No
+899,IT,Software Engineer,38,4,2+ years,3,4,Yes,5500,No
+491,Research & Development,Laboratory Technician,43,6,2+ years,1,3,No,8800,No
+481,Sales,Sales Representative,40,11,2+ years,3,2,No,6300,No
+37,Operations,Operations Manager,34,0,Under 2,2,2,No,9600,No
+1095,Operations,Operations Analyst,49,16,2+ years,2,4,No,8700,No
+131,IT,IT Support,60,0,Under 2,4,1,No,4800,No
+1306,IT,Software Engineer,54,20,2+ years,3,3,No,8900,No
+781,Sales,Sales Executive,57,13,2+ years,2,4,No,9700,No
+89,Research & Development,Research Scientist,60,1,Under 2,2,4,No,7800,Yes
+207,Research & Development,Research Scientist,26,1,Under 2,4,2,No,5300,No
+888,Operations,Operations Manager,31,6,2+ years,1,4,Yes,7400,No
+1290,Sales,Sales Representative,49,17,2+ years,1,1,No,8500,Yes
+112,IT,IT Support,42,1,Under 2,2,4,No,5400,No
+949,IT,IT Support,53,6,2+ years,4,1,No,4300,No
+557,Research & Development,Research Scientist,39,8,2+ years,2,2,No,6200,No
+294,IT,Software Engineer,25,1,Under 2,1,3,No,5000,No
+707,Operations,Operations Analyst,39,3,2+ years,1,3,Yes,5200,No
+1165,Sales,Sales Executive,56,17,2+ years,3,3,Yes,11400,No
+408,Research & Development,Laboratory Technician,49,14,2+ years,3,3,Yes,7700,No
+1341,IT,IT Support,46,18,2+ years,4,3,Yes,12000,No
+717,Research & Development,Laboratory Technician,45,18,2+ years,4,3,No,8600,No
+336,Research & Development,Laboratory Technician,52,1,Under 2,2,2,No,3200,No
+550,Operations,Operations Manager,37,13,2+ years,2,3,Yes,12200,No
+798,Sales,Sales Executive,49,19,2+ years,4,1,No,11500,No
+69,Sales,Sales Executive,36,0,Under 2,4,1,No,2700,No
+501,IT,IT Support,55,10,2+ years,3,4,No,5200,No
+163,Research & Development,Research Scientist,41,1,Under 2,3,3,No,6400,No
+119,Research & Development,Research Scientist,27,1,Under 2,2,4,No,5900,No
+118,IT,IT Support,40,0,Under 2,1,3,No,4500,No
+978,Research & Development,Research Scientist,49,2,2+ years,1,3,No,4800,No
+1238,Research & Development,Laboratory Technician,46,15,2+ years,3,2,No,11100,No
+923,IT,Software Engineer,40,13,2+ years,4,2,No,9800,No
+887,Operations,Operations Manager,53,19,2+ years,1,2,Yes,13200,No
+645,Operations,Operations Analyst,59,6,2+ years,3,2,No,5600,No
+405,IT,Software Engineer,40,19,2+ years,2,3,Yes,10700,No
+583,Research & Development,Research Scientist,49,15,2+ years,2,3,Yes,9200,No
+260,Research & Development,Research Scientist,43,1,Under 2,3,2,No,4200,No
+500,IT,Software Engineer,37,3,2+ years,1,1,Yes,8000,No
+1351,Research & Development,Research Scientist,55,6,2+ years,4,3,Yes,4500,No
+285,Research & Development,Laboratory Technician,35,1,Under 2,3,2,No,3400,Yes
+906,Operations,Operations Analyst,32,11,2+ years,4,4,Yes,5700,No
+1323,Research & Development,Research Scientist,51,16,2+ years,3,4,No,10100,No
+426,Sales,Sales Executive,52,10,2+ years,4,1,Yes,6400,No
+11,Human Resources,HR Specialist,29,1,Under 2,4,4,Yes,7400,No
+420,Operations,Operations Analyst,52,2,2+ years,2,3,No,4900,No
+280,Operations,Operations Analyst,24,0,Under 2,3,1,No,5900,Yes
+210,Research & Development,Laboratory Technician,31,0,Under 2,4,2,No,4300,No
+858,Research & Development,Research Scientist,28,9,2+ years,3,1,Yes,7400,No
+609,Human Resources,HR Specialist,60,20,2+ years,2,3,Yes,7800,Yes
+433,Research & Development,Laboratory Technician,39,12,2+ years,3,1,No,9000,No
+265,Sales,Sales Executive,39,0,Under 2,4,1,Yes,7200,No
+878,Operations,Operations Manager,53,16,2+ years,2,2,Yes,14600,Yes
+146,Sales,Sales Executive,48,1,Under 2,3,4,No,5100,No
+160,Sales,Sales Executive,31,1,Under 2,4,2,No,6900,No
+620,Sales,Sales Executive,49,13,2+ years,2,3,No,7800,No
+786,Research & Development,Research Manager,55,4,2+ years,1,2,No,9300,No
+381,Research & Development,Laboratory Technician,41,15,2+ years,2,2,No,10100,No
+911,Sales,Sales Executive,29,10,2+ years,4,1,No,8300,No
+1234,Sales,Sales Executive,47,14,2+ years,1,3,No,6600,No
+1020,Research & Development,Research Manager,46,10,2+ years,3,3,No,12300,No
+853,Research & Development,Laboratory Technician,54,11,2+ years,3,3,Yes,9600,No
+1248,Human Resources,HR Specialist,49,15,2+ years,1,1,No,8800,No
+761,IT,Software Engineer,40,19,2+ years,2,1,No,9400,Yes
+1303,Research & Development,Research Scientist,31,4,2+ years,2,3,No,7400,No
+704,Operations,Operations Manager,39,2,2+ years,4,2,No,10800,No
+1157,Research & Development,Research Manager,39,17,2+ years,1,4,Yes,14100,No
+803,Operations,Operations Manager,48,4,2+ years,4,4,Yes,9900,No
+47,Research & Development,Laboratory Technician,41,1,Under 2,1,4,No,7700,No
+16,IT,Software Engineer,53,0,Under 2,4,3,No,3800,No
+640,IT,IT Support,47,13,2+ years,3,2,No,6400,No
+1240,Research & Development,Laboratory Technician,45,12,2+ years,1,4,No,6600,No
+508,Sales,Sales Representative,40,20,2+ years,4,4,No,8300,No
+209,Human Resources,HR Specialist,56,1,Under 2,3,3,Yes,3800,No
+75,IT,Software Engineer,50,0,Under 2,3,3,No,6100,No
+1250,Operations,Operations Manager,57,13,2+ years,4,4,No,8900,No
+227,Research & Development,Research Manager,60,0,Under 2,2,3,Yes,8000,Yes
+960,IT,IT Support,39,20,2+ years,3,3,No,7900,No
+469,Operations,Operations Analyst,34,16,2+ years,2,4,No,10000,No
+686,Sales,Sales Representative,25,5,2+ years,4,2,Yes,7000,No
+220,IT,IT Support,40,1,Under 2,4,4,No,2900,No
+46,Research & Development,Laboratory Technician,28,1,Under 2,3,3,No,4200,Yes
+941,Research & Development,Research Manager,44,7,2+ years,1,3,Yes,10800,No
+750,IT,Software Engineer,54,15,2+ years,2,4,No,9000,No
+1058,Sales,Sales Representative,30,12,2+ years,4,4,Yes,8800,No
+775,IT,IT Support,33,13,2+ years,3,1,No,8600,No
+849,IT,IT Support,45,8,2+ years,2,3,Yes,8200,No
+445,Research & Development,Laboratory Technician,25,5,2+ years,3,3,Yes,6200,Yes
+54,Sales,Sales Executive,30,0,Under 2,3,2,No,2900,No
+727,Operations,Operations Manager,48,3,2+ years,1,3,No,9000,No
+361,Operations,Operations Analyst,51,7,2+ years,4,1,No,7000,No
+644,Sales,Sales Executive,43,6,2+ years,3,2,No,7600,No
+1130,Sales,Sales Executive,53,9,2+ years,1,1,No,7500,No
+1168,Research & Development,Research Manager,30,8,2+ years,2,4,No,10400,No
+49,Operations,Operations Manager,42,0,Under 2,3,1,No,6500,No
+757,Research & Development,Research Manager,40,19,2+ years,2,1,No,13400,No
+548,Sales,Sales Representative,46,2,2+ years,4,1,No,6300,No
+1083,Sales,Sales Executive,38,7,2+ years,3,1,No,6000,No
+916,Sales,Sales Executive,55,7,2+ years,4,4,No,8000,No
+178,IT,IT Support,53,1,Under 2,3,3,No,4100,No
+556,Operations,Operations Analyst,43,17,2+ years,2,2,No,8500,No
+585,IT,IT Support,41,11,2+ years,3,1,No,10000,No
+1008,Operations,Operations Manager,28,2,2+ years,4,2,No,7700,No
+1149,Research & Development,Research Manager,54,2,2+ years,1,4,Yes,7300,No
+811,Operations,Operations Manager,50,6,2+ years,3,1,Yes,7500,No
+694,IT,IT Support,39,19,2+ years,1,4,No,8200,No
+692,Sales,Sales Executive,36,17,2+ years,4,1,Yes,10400,No
+541,Research & Development,Research Manager,40,13,2+ years,3,4,Yes,11700,No
+57,Sales,Sales Representative,28,1,Under 2,1,2,No,3900,No
+1185,Sales,Sales Executive,49,6,2+ years,1,2,No,8400,No
+1360,Research & Development,Research Manager,45,14,2+ years,4,2,No,10300,No
+758,Operations,Operations Analyst,58,19,2+ years,3,4,No,9700,No
+706,Operations,Operations Analyst,47,20,2+ years,1,4,No,10700,No
+840,Research & Development,Laboratory Technician,31,3,2+ years,2,3,No,6800,No
+496,Research & Development,Laboratory Technician,57,11,2+ years,1,3,No,5700,No
+575,Human Resources,HR Manager,56,10,2+ years,4,3,No,9500,No
+1150,Research & Development,Laboratory Technician,47,17,2+ years,1,3,Yes,9400,No
+1012,Sales,Sales Representative,38,19,2+ years,2,2,No,8500,No
+504,Research & Development,Research Manager,46,2,2+ years,3,2,Yes,8400,No
+25,Research & Development,Research Scientist,42,0,Under 2,3,1,Yes,4500,No
+695,Research & Development,Laboratory Technician,53,16,2+ years,3,2,Yes,9600,No
+1107,Research & Development,Laboratory Technician,55,7,2+ years,4,4,No,7500,No
+387,Research & Development,Research Manager,41,9,2+ years,2,1,No,11000,Yes
+446,Research & Development,Research Scientist,57,18,2+ years,3,3,No,10000,No
+693,Research & Development,Laboratory Technician,47,20,2+ years,3,4,No,9300,No
+437,Research & Development,Laboratory Technician,47,11,2+ years,3,3,No,6300,Yes
+642,Research & Development,Research Manager,48,14,2+ years,3,1,No,11000,No
+300,Sales,Sales Representative,44,1,Under 2,3,4,No,4800,Yes
+1081,IT,IT Support,25,2,2+ years,4,4,Yes,7300,Yes
+1158,Sales,Sales Representative,43,10,2+ years,4,3,No,6700,No
+139,Sales,Sales Executive,22,0,Under 2,4,3,No,6400,No
+681,Research & Development,Research Manager,31,2,2+ years,2,4,No,11000,No
+290,IT,IT Support,36,1,Under 2,4,3,Yes,7200,No
+996,Human Resources,HR Manager,30,4,2+ years,3,2,No,9500,No
+659,IT,IT Support,53,7,2+ years,4,1,Yes,5000,No
+560,Operations,Operations Analyst,59,17,2+ years,2,3,No,7400,No
+404,Human Resources,HR Manager,39,15,2+ years,2,1,No,13900,No
+535,IT,IT Support,55,15,2+ years,3,3,No,8300,No
+1151,Research & Development,Research Manager,53,7,2+ years,3,3,Yes,10900,No
+900,Operations,Operations Manager,56,14,2+ years,1,2,Yes,11500,No
+755,Sales,Sales Executive,39,10,2+ years,3,4,Yes,10000,No
+540,Research & Development,Research Manager,54,10,2+ years,4,4,No,12700,No
+1311,Human Resources,HR Manager,39,10,2+ years,4,4,No,11000,No
+1163,Research & Development,Research Scientist,32,13,2+ years,4,2,No,6200,No
+1375,Operations,Operations Manager,49,19,2+ years,3,3,Yes,12400,No
+94,Sales,Sales Representative,50,1,Under 2,3,3,No,6100,No
+533,Sales,Sales Executive,55,18,2+ years,4,4,No,8600,No
+102,Research & Development,Research Scientist,59,1,Under 2,3,4,Yes,4100,No
+893,Research & Development,Research Scientist,37,17,2+ years,1,2,Yes,9200,No
+676,Research & Development,Laboratory Technician,47,19,2+ years,2,1,Yes,10700,No
+492,Research & Development,Research Manager,33,4,2+ years,4,3,No,7100,No
+769,Human Resources,HR Specialist,41,16,2+ years,2,4,No,9300,No
+836,Sales,Sales Executive,55,6,2+ years,1,1,No,5500,No
+43,Operations,Operations Analyst,47,0,Under 2,2,3,No,4700,No
+809,Research & Development,Laboratory Technician,35,10,2+ years,3,4,No,9300,No
+193,Sales,Sales Representative,42,0,Under 2,2,1,No,3500,No
+867,Research & Development,Research Manager,59,13,2+ years,4,1,No,9200,No
+246,IT,Software Engineer,32,1,Under 2,2,4,No,5500,No
+1148,Research & Development,Research Manager,45,16,2+ years,2,3,Yes,11200,No
+375,Sales,Sales Executive,42,12,2+ years,1,2,No,8100,No
+1242,Human Resources,HR Manager,44,20,2+ years,1,2,No,15200,No
+347,Human Resources,HR Specialist,40,1,Under 2,4,1,No,7000,Yes
+68,IT,Software Engineer,55,1,Under 2,2,1,No,5600,No
+905,Research & Development,Laboratory Technician,51,18,2+ years,1,4,No,8400,No
+685,Sales,Sales Representative,50,17,2+ years,4,2,Yes,9600,No
+120,Research & Development,Laboratory Technician,46,1,Under 2,4,3,Yes,2800,No
+459,Operations,Operations Analyst,42,7,2+ years,2,4,No,7400,No
+399,Research & Development,Research Manager,34,10,2+ years,2,1,No,8100,No
+993,Sales,Sales Executive,46,3,2+ years,3,3,No,6600,No
+675,IT,Software Engineer,42,8,2+ years,1,2,No,7100,No
+1251,Operations,Operations Manager,43,9,2+ years,3,3,No,11200,No
+1037,Sales,Sales Representative,50,14,2+ years,3,2,No,9900,No
+628,Research & Development,Laboratory Technician,55,6,2+ years,4,4,No,8700,No
+1039,Research & Development,Laboratory Technician,52,7,2+ years,3,2,No,7500,No
+618,Sales,Sales Executive,40,3,2+ years,4,1,No,5700,No
+1262,Research & Development,Research Scientist,46,13,2+ years,4,2,No,9300,No
+1241,IT,Software Engineer,59,15,2+ years,2,1,No,10100,Yes
+103,Research & Development,Laboratory Technician,28,0,Under 2,3,1,Yes,3500,No
+172,IT,Software Engineer,42,0,Under 2,2,4,No,6800,No
+531,Human Resources,HR Manager,54,20,2+ years,4,2,No,12100,No
+605,Research & Development,Laboratory Technician,40,7,2+ years,4,3,No,4800,No
+185,Research & Development,Research Scientist,24,0,Under 2,4,2,No,5900,Yes
+742,Operations,Operations Analyst,53,11,2+ years,3,2,No,7800,No
+1395,IT,IT Support,33,10,2+ years,4,3,No,8500,No
+111,Operations,Operations Analyst,30,0,Under 2,4,4,No,6300,No
+299,Research & Development,Research Scientist,52,1,Under 2,2,3,No,3300,No
+320,Research & Development,Research Manager,30,0,Under 2,2,2,No,8700,No
+124,IT,Software Engineer,38,0,Under 2,2,3,No,4600,No
+551,Research & Development,Laboratory Technician,60,10,2+ years,2,1,No,7900,No
+40,Sales,Sales Representative,30,0,Under 2,3,3,No,3500,No
+1159,Research & Development,Research Manager,60,5,2+ years,4,2,Yes,8000,No
+32,Operations,Operations Manager,47,0,Under 2,3,1,No,7600,No
+456,IT,IT Support,30,6,2+ years,4,1,No,6000,No
+153,Research & Development,Laboratory Technician,28,1,Under 2,2,1,No,7600,Yes
+920,Sales,Sales Representative,53,15,2+ years,4,1,No,10100,No
+875,Sales,Sales Representative,57,18,2+ years,4,2,No,9800,No
+930,Operations,Operations Analyst,56,7,2+ years,4,4,No,5600,No
+452,Research & Development,Laboratory Technician,31,5,2+ years,3,3,No,4700,Yes
+833,Research & Development,Research Manager,53,8,2+ years,2,4,Yes,11700,No
+808,IT,IT Support,46,17,2+ years,4,1,No,11600,No
+1009,Research & Development,Research Manager,60,9,2+ years,3,3,No,11400,No
+1196,IT,IT Support,48,6,2+ years,4,2,No,8000,No
+992,IT,IT Support,60,3,2+ years,4,4,Yes,3800,No
+1304,Research & Development,Research Manager,31,2,2+ years,2,3,No,6100,No
+100,Sales,Sales Representative,55,1,Under 2,4,1,No,6100,No
+1396,Research & Development,Research Scientist,53,6,2+ years,3,2,No,5400,No
+224,Research & Development,Research Manager,38,0,Under 2,3,4,No,6500,Yes
+917,Research & Development,Research Scientist,26,8,2+ years,2,4,Yes,8100,No
+187,Research & Development,Research Manager,32,0,Under 2,3,2,No,6200,No
+511,Sales,Sales Executive,43,20,2+ years,3,3,No,10300,No
+1032,Sales,Sales Executive,43,19,2+ years,2,4,Yes,10600,No
+652,Operations,Operations Manager,51,9,2+ years,3,1,No,11100,No
+1252,IT,Software Engineer,22,2,2+ years,4,4,Yes,6100,No
+177,IT,Software Engineer,51,1,Under 2,2,2,No,5800,Yes
+72,Research & Development,Research Scientist,33,1,Under 2,3,4,No,7600,Yes
+384,IT,IT Support,57,14,2+ years,4,3,No,9000,Yes
+577,Research & Development,Laboratory Technician,24,5,2+ years,1,4,No,8100,No
+963,IT,IT Support,24,3,2+ years,3,3,Yes,6500,No
+870,Operations,Operations Manager,38,10,2+ years,2,2,Yes,10700,No
+314,Sales,Sales Executive,36,1,Under 2,3,2,No,7300,No
+394,Sales,Sales Representative,56,11,2+ years,2,2,No,8000,No
+335,Human Resources,HR Specialist,48,1,Under 2,4,4,Yes,6800,No
+5,Operations,Operations Analyst,45,1,Under 2,4,4,No,7300,No
+1354,Human Resources,HR Specialist,45,19,2+ years,3,1,No,7700,No
+542,IT,Software Engineer,46,14,2+ years,4,1,No,7000,No
+1346,Research & Development,Laboratory Technician,49,16,2+ years,3,2,Yes,9000,No
+173,Sales,Sales Executive,32,1,Under 2,3,1,No,5600,No
+1202,Research & Development,Laboratory Technician,59,6,2+ years,2,2,No,6000,No
+383,Research & Development,Research Scientist,55,4,2+ years,2,2,No,8000,No
+1147,Operations,Operations Manager,55,18,2+ years,4,1,No,10700,No
+61,Research & Development,Research Manager,30,0,Under 2,1,2,No,7300,No
+1207,Research & Development,Research Scientist,34,12,2+ years,3,1,Yes,5900,Yes
+63,Operations,Operations Manager,43,0,Under 2,4,4,No,8700,No
+621,Research & Development,Research Manager,42,11,2+ years,1,4,No,9000,No
+21,Operations,Operations Analyst,22,1,Under 2,1,2,Yes,7600,No
+264,Sales,Sales Representative,23,0,Under 2,3,1,Yes,6100,No
+537,Sales,Sales Representative,52,17,2+ years,4,1,Yes,9000,No
+810,IT,IT Support,30,2,2+ years,4,2,No,6800,No
+1339,Sales,Sales Representative,32,6,2+ years,3,3,No,6500,No
+968,Research & Development,Laboratory Technician,38,16,2+ years,1,2,No,11100,No
+1364,Sales,Sales Representative,35,13,2+ years,3,2,No,9800,No
+1145,Operations,Operations Analyst,57,12,2+ years,4,2,No,8000,No
+1271,Research & Development,Research Scientist,55,10,2+ years,4,1,No,9700,No
+663,Operations,Operations Manager,52,2,2+ years,3,3,Yes,10500,No
+360,Sales,Sales Representative,51,18,2+ years,1,1,Yes,10300,No
+233,Research & Development,Research Manager,50,1,Under 2,3,3,No,8600,No
+1214,Sales,Sales Executive,38,8,2+ years,3,3,Yes,6500,Yes
+412,Research & Development,Laboratory Technician,44,19,2+ years,3,4,No,9900,No
+267,Research & Development,Research Manager,48,0,Under 2,3,2,No,9600,No
+1358,Sales,Sales Executive,45,18,2+ years,2,3,No,7400,No
+93,IT,Software Engineer,38,0,Under 2,3,2,No,3100,No
+1319,Research & Development,Research Manager,41,14,2+ years,3,1,No,11700,No
+872,IT,IT Support,52,12,2+ years,4,1,No,9800,No
+441,Research & Development,Research Scientist,42,7,2+ years,2,1,Yes,5700,No
+1229,Sales,Sales Executive,27,5,2+ years,2,2,No,7000,No
+1133,Research & Development,Research Manager,51,11,2+ years,3,4,Yes,13000,No
+364,Research & Development,Laboratory Technician,55,19,2+ years,3,3,Yes,9400,No
+319,Sales,Sales Executive,40,1,Under 2,4,2,No,3900,No
+1160,Sales,Sales Representative,33,6,2+ years,3,3,No,4200,No
+188,Research & Development,Research Scientist,51,1,Under 2,1,1,No,5900,Yes
+352,IT,Software Engineer,50,15,2+ years,4,1,No,8700,No
+142,Research & Development,Research Manager,28,1,Under 2,3,4,Yes,10300,Yes
+486,Research & Development,Laboratory Technician,37,18,2+ years,4,3,No,10400,No
+856,Research & Development,Laboratory Technician,52,13,2+ years,3,2,Yes,9400,No
+391,Research & Development,Research Manager,40,12,2+ years,4,2,No,10100,No
+1385,Research & Development,Laboratory Technician,44,13,2+ years,4,4,Yes,7100,No
+951,Research & Development,Laboratory Technician,48,11,2+ years,1,2,Yes,7800,No
+1261,Research & Development,Research Scientist,34,5,2+ years,1,3,Yes,4400,Yes
+1175,Research & Development,Research Manager,44,18,2+ years,2,2,Yes,11200,Yes
+588,Operations,Operations Manager,53,7,2+ years,1,1,No,11400,No
+414,Operations,Operations Analyst,53,8,2+ years,1,4,Yes,5800,No
+1223,Research & Development,Research Scientist,40,4,2+ years,3,4,No,4100,No
+92,Sales,Sales Representative,35,1,Under 2,4,4,Yes,7600,Yes
+1213,Research & Development,Research Scientist,41,5,2+ years,1,3,Yes,8200,No
+834,Research & Development,Research Manager,59,20,2+ years,3,4,No,14000,No
+747,Sales,Sales Representative,23,4,2+ years,1,2,No,3900,No
+988,Sales,Sales Executive,43,12,2+ years,2,1,Yes,10500,No
+1068,Operations,Operations Manager,40,17,2+ years,1,3,No,13500,No
+1361,Sales,Sales Representative,44,5,2+ years,4,3,No,4300,No
+1025,Sales,Sales Representative,55,8,2+ years,3,4,No,5300,No
+184,Research & Development,Research Manager,30,0,Under 2,4,1,Yes,10500,No
+778,Sales,Sales Executive,36,13,2+ years,3,1,No,10500,No
+793,Research & Development,Laboratory Technician,32,5,2+ years,4,4,No,6400,No
+616,Operations,Operations Manager,43,12,2+ years,4,4,No,13600,No
+255,Operations,Operations Analyst,52,1,Under 2,1,2,No,6900,Yes
+200,Sales,Sales Representative,49,1,Under 2,3,1,No,5800,No
+751,IT,IT Support,33,8,2+ years,4,2,No,5700,No
+166,Research & Development,Research Manager,57,1,Under 2,3,1,No,7300,No
+1390,IT,IT Support,58,19,2+ years,4,1,No,10000,No
+424,Sales,Sales Representative,50,3,2+ years,4,2,Yes,4300,No
+1044,Research & Development,Research Scientist,40,14,2+ years,4,4,Yes,7300,No
+971,Research & Development,Laboratory Technician,48,14,2+ years,4,2,No,6500,No
+1003,Research & Development,Research Scientist,34,2,2+ years,3,2,No,7000,No
+73,IT,Software Engineer,59,0,Under 2,1,3,No,7100,No
+794,Sales,Sales Representative,46,19,2+ years,4,3,No,9800,No
+123,Research & Development,Laboratory Technician,26,1,Under 2,1,3,No,5400,Yes
+602,IT,IT Support,46,10,2+ years,4,4,No,6700,No
+367,Sales,Sales Executive,48,14,2+ years,4,3,Yes,9600,No
+1367,IT,IT Support,58,18,2+ years,1,3,No,9500,No
+730,Sales,Sales Representative,41,5,2+ years,3,4,No,5400,No
+1007,Operations,Operations Analyst,26,7,2+ years,2,2,Yes,6500,No
+625,Research & Development,Research Scientist,52,12,2+ years,3,2,No,6900,No
+7,Operations,Operations Analyst,44,0,Under 2,3,4,No,5500,No
+1398,Sales,Sales Representative,58,7,2+ years,4,2,No,7800,No
+601,IT,IT Support,31,13,2+ years,4,4,No,8800,No
+698,Sales,Sales Representative,57,5,2+ years,2,1,No,7100,No
+553,IT,Software Engineer,42,16,2+ years,3,1,No,9800,No
+785,Research & Development,Research Manager,51,19,2+ years,4,4,No,10600,No
+148,Research & Development,Research Manager,48,1,Under 2,1,3,No,10300,Yes
+417,Research & Development,Laboratory Technician,57,5,2+ years,4,1,No,7200,No
+521,Operations,Operations Manager,32,13,2+ years,3,4,No,9700,No
+1005,Sales,Sales Executive,45,13,2+ years,1,1,Yes,10700,No
+1023,Sales,Sales Representative,43,6,2+ years,4,3,Yes,6900,No
+239,Human Resources,HR Specialist,24,0,Under 2,2,2,No,5900,No
+339,Research & Development,Research Manager,40,1,Under 2,3,2,Yes,7700,Yes
+1211,Research & Development,Laboratory Technician,51,19,2+ years,3,1,No,10000,Yes
+1122,Research & Development,Research Scientist,52,13,2+ years,4,2,No,7900,No
+1061,Sales,Sales Representative,54,8,2+ years,3,2,No,5700,No
+925,Sales,Sales Representative,45,19,2+ years,1,1,No,8700,Yes
+318,Research & Development,Laboratory Technician,60,1,Under 2,3,3,No,7600,No
+463,Operations,Operations Manager,50,6,2+ years,3,4,Yes,7400,No
+678,IT,IT Support,58,6,2+ years,3,4,No,7800,No
+1102,IT,IT Support,24,6,2+ years,3,2,Yes,6600,No
+1297,Research & Development,Research Manager,45,3,2+ years,3,3,Yes,9700,No
+1015,IT,Software Engineer,60,17,2+ years,3,4,No,8600,No
+783,Operations,Operations Analyst,43,16,2+ years,1,4,No,7600,No
+1073,Research & Development,Research Scientist,31,11,2+ years,3,1,No,8500,No
+942,Operations,Operations Manager,55,5,2+ years,4,3,Yes,7800,No
+503,Research & Development,Laboratory Technician,45,18,2+ years,1,3,No,10300,No
+613,Sales,Sales Executive,53,9,2+ years,3,2,No,9600,No
+1275,Research & Development,Research Scientist,41,2,2+ years,4,2,No,7600,No
+29,Operations,Operations Analyst,39,1,Under 2,2,4,Yes,3200,No
+746,Research & Development,Research Scientist,60,8,2+ years,4,4,No,9300,No
+1245,Research & Development,Laboratory Technician,55,13,2+ years,3,4,No,6800,No
+1002,Research & Development,Laboratory Technician,33,12,2+ years,3,4,No,6000,No
+283,Sales,Sales Executive,48,1,Under 2,3,3,Yes,3600,No
+737,Sales,Sales Representative,23,4,2+ years,3,3,No,4800,No
+891,Research & Development,Research Scientist,39,16,2+ years,1,2,Yes,10500,No
+1017,Research & Development,Laboratory Technician,33,13,2+ years,2,1,Yes,9500,Yes
+1266,Sales,Sales Executive,39,18,2+ years,4,2,No,7400,No
+66,Sales,Sales Executive,48,1,Under 2,3,1,Yes,6500,No
+152,Sales,Sales Representative,48,0,Under 2,3,3,No,7500,No
+948,Operations,Operations Analyst,39,17,2+ years,4,4,No,10900,No
+1098,Operations,Operations Manager,50,20,2+ years,4,1,No,15300,No
+356,Sales,Sales Representative,46,6,2+ years,4,2,No,5400,No
+1078,Operations,Operations Manager,32,4,2+ years,3,2,No,8600,No
+666,Sales,Sales Representative,57,13,2+ years,1,1,No,8600,No
+1272,Research & Development,Research Manager,38,4,2+ years,3,1,No,9900,No
+460,IT,IT Support,42,7,2+ years,1,4,No,8200,No
+1264,Sales,Sales Representative,42,2,2+ years,4,1,Yes,7000,Yes
+1162,Research & Development,Research Scientist,44,17,2+ years,1,4,No,9100,No
+176,IT,IT Support,36,0,Under 2,4,1,No,4800,No
+67,Sales,Sales Representative,42,1,Under 2,3,2,No,5000,No
+447,Operations,Operations Manager,60,17,2+ years,3,2,Yes,10100,No
+1246,Operations,Operations Manager,39,16,2+ years,3,2,No,12800,No
+1072,Sales,Sales Representative,52,8,2+ years,1,3,No,7600,No
+449,IT,Software Engineer,60,3,2+ years,3,3,No,8100,No
+634,Sales,Sales Executive,56,19,2+ years,2,3,No,7600,No
+1219,Operations,Operations Analyst,31,4,2+ years,4,2,No,7600,No
+55,Research & Development,Research Scientist,57,1,Under 2,3,1,No,5900,No
+857,Research & Development,Research Manager,40,4,2+ years,3,4,Yes,7900,No
+589,Sales,Sales Representative,27,2,2+ years,2,1,Yes,5200,Yes
+1349,Sales,Sales Representative,51,18,2+ years,3,2,No,10100,No
+477,Sales,Sales Executive,51,3,2+ years,3,4,No,8000,No
+987,Operations,Operations Analyst,48,2,2+ years,4,2,No,5100,No
+1302,Sales,Sales Executive,58,18,2+ years,4,4,No,8600,No
+568,IT,Software Engineer,39,11,2+ years,2,1,No,7100,No
+1289,Sales,Sales Executive,43,10,2+ years,4,1,No,5700,No
+1042,Research & Development,Research Manager,40,19,2+ years,1,3,Yes,13100,No
+1075,IT,IT Support,33,14,2+ years,4,2,Yes,6400,No
+357,Research & Development,Laboratory Technician,29,10,2+ years,4,1,No,8600,No
+738,Human Resources,HR Manager,42,2,2+ years,4,4,Yes,10700,No
+234,Research & Development,Research Manager,38,1,Under 2,3,2,No,8200,No
+619,Operations,Operations Analyst,43,8,2+ years,4,1,No,5400,No
+847,Research & Development,Laboratory Technician,55,15,2+ years,3,4,Yes,11200,No
+1383,Operations,Operations Analyst,50,10,2+ years,4,1,No,10000,No
+108,IT,IT Support,36,1,Under 2,3,3,No,4700,No
+322,Research & Development,Research Manager,49,1,Under 2,2,2,No,6200,Yes
+549,Research & Development,Research Manager,44,8,2+ years,3,1,No,12200,No
+1292,Human Resources,HR Manager,47,18,2+ years,1,2,Yes,13900,No
+726,Research & Development,Laboratory Technician,50,18,2+ years,4,1,Yes,9800,No
+1224,Research & Development,Laboratory Technician,55,13,2+ years,3,1,Yes,8000,No
+804,Sales,Sales Representative,60,16,2+ years,4,2,Yes,9000,No
+1298,Sales,Sales Representative,57,8,2+ years,3,3,No,5500,No
+132,Sales,Sales Executive,44,1,Under 2,2,4,No,5800,Yes
+593,Operations,Operations Manager,43,10,2+ years,4,1,Yes,11700,No
+552,Operations,Operations Manager,48,18,2+ years,4,3,No,12200,No
+1348,Sales,Sales Executive,60,6,2+ years,4,3,No,6900,No
+1169,Research & Development,Research Scientist,39,17,2+ years,4,2,No,8000,No
+720,Sales,Sales Executive,44,10,2+ years,2,3,Yes,6000,Yes
+848,Sales,Sales Representative,33,12,2+ years,3,4,No,6400,No
+881,Operations,Operations Analyst,55,10,2+ years,2,4,No,10000,No
+330,IT,IT Support,39,1,Under 2,3,2,No,7500,No
+138,Research & Development,Laboratory Technician,27,0,Under 2,3,3,No,6600,No
+710,Research & Development,Research Manager,33,6,2+ years,1,1,No,11000,No
+79,Operations,Operations Manager,47,1,Under 2,3,2,Yes,10300,Yes
+366,Sales,Sales Executive,55,15,2+ years,1,3,No,9100,No
+554,Human Resources,HR Manager,53,9,2+ years,3,2,No,12100,No
+328,Research & Development,Research Scientist,28,1,Under 2,4,1,No,4500,No
+1099,Operations,Operations Analyst,42,15,2+ years,4,2,Yes,7300,No
+922,Sales,Sales Representative,39,12,2+ years,4,4,Yes,9000,No
+1237,Sales,Sales Executive,40,3,2+ years,1,4,No,4900,No
+380,Sales,Sales Representative,46,16,2+ years,1,4,No,6900,No
+442,Research & Development,Research Manager,52,7,2+ years,3,1,Yes,10800,No
+1022,Research & Development,Research Manager,53,12,2+ years,2,3,Yes,10900,No
+1205,Operations,Operations Analyst,25,2,2+ years,1,2,Yes,7700,Yes
+1333,Research & Development,Research Scientist,55,2,2+ years,2,2,Yes,6900,No
+373,Sales,Sales Executive,58,16,2+ years,2,1,No,10400,No
+1029,Research & Development,Laboratory Technician,30,2,2+ years,3,1,No,7700,No
+724,Research & Development,Research Scientist,34,13,2+ years,1,3,No,7300,No
+268,Sales,Sales Representative,41,1,Under 2,4,4,No,6100,No
+1381,IT,Software Engineer,39,10,2+ years,2,4,Yes,5500,No
+1177,Research & Development,Research Manager,34,3,2+ years,3,2,No,7200,No
+924,Sales,Sales Representative,52,8,2+ years,2,4,Yes,7100,No
+910,IT,Software Engineer,59,16,2+ years,3,3,No,8400,No
+590,Sales,Sales Representative,34,16,2+ years,4,2,Yes,8400,No
+643,Research & Development,Laboratory Technician,48,20,2+ years,2,3,No,12100,No
+410,Sales,Sales Executive,34,10,2+ years,3,2,No,7900,No
+595,IT,Software Engineer,31,11,2+ years,4,2,No,7400,No
+532,IT,Software Engineer,42,12,2+ years,4,1,Yes,6500,No
+1209,IT,Software Engineer,55,10,2+ years,4,3,No,7300,No
+191,Human Resources,HR Specialist,33,0,Under 2,1,4,Yes,4100,Yes
+423,Research & Development,Research Scientist,42,18,2+ years,3,1,Yes,9200,No
+197,Research & Development,Research Manager,23,1,Under 2,2,4,No,8600,Yes
+582,Research & Development,Research Scientist,44,19,2+ years,2,3,No,11100,No
+1124,Research & Development,Research Scientist,46,12,2+ years,3,3,No,6400,No
+570,Research & Development,Research Scientist,50,19,2+ years,4,3,No,10300,No
+425,IT,IT Support,57,9,2+ years,3,4,Yes,7700,No
+1330,Human Resources,HR Specialist,33,8,2+ years,1,1,Yes,6600,Yes
+1179,Research & Development,Laboratory Technician,29,11,2+ years,2,1,No,7200,No
+1131,Human Resources,HR Specialist,56,13,2+ years,4,3,Yes,8100,No
+1053,Operations,Operations Manager,35,14,2+ years,4,1,Yes,11800,No
+879,Research & Development,Research Scientist,29,4,2+ years,4,2,No,7800,No
+22,Sales,Sales Representative,23,0,Under 2,4,1,Yes,3100,No
+250,Human Resources,HR Manager,31,0,Under 2,1,1,No,9600,No
+304,Research & Development,Laboratory Technician,38,1,Under 2,4,2,No,5800,No
+13,Sales,Sales Executive,48,0,Under 2,4,2,No,5700,No
+149,Sales,Sales Representative,40,1,Under 2,1,3,No,5600,Yes
+222,Research & Development,Research Scientist,48,1,Under 2,2,1,No,4900,Yes
+1050,Research & Development,Laboratory Technician,27,9,2+ years,2,1,No,6400,No
+664,IT,Software Engineer,49,17,2+ years,2,4,No,11800,No
+451,Research & Development,Research Manager,58,19,2+ years,2,2,Yes,10500,No
+1142,Sales,Sales Representative,60,8,2+ years,4,1,No,6600,No
+1040,Operations,Operations Analyst,27,7,2+ years,3,1,No,5600,No
+994,Sales,Sales Executive,60,2,2+ years,3,4,No,5800,No
+1389,Research & Development,Research Manager,58,4,2+ years,4,2,No,11000,No
+1093,IT,IT Support,28,4,2+ years,2,4,No,5900,No
+854,Research & Development,Research Scientist,53,19,2+ years,2,1,No,12200,No
+230,Research & Development,Research Scientist,36,0,Under 2,3,4,Yes,7200,Yes
+507,Operations,Operations Analyst,44,18,2+ years,1,2,Yes,8100,Yes
+1116,Sales,Sales Executive,59,18,2+ years,2,4,Yes,12000,No
+281,Sales,Sales Representative,53,0,Under 2,1,2,Yes,5600,No
+1057,Operations,Operations Analyst,54,12,2+ years,4,4,No,8300,No
+159,IT,IT Support,58,1,Under 2,1,1,Yes,7100,No
+562,Research & Development,Research Scientist,23,5,2+ years,3,4,No,5500,No
+252,Research & Development,Laboratory Technician,56,1,Under 2,4,3,No,7200,No
+42,Research & Development,Research Scientist,36,1,Under 2,4,2,No,4200,No
+846,Operations,Operations Manager,23,4,2+ years,4,1,No,6800,No
+1111,IT,IT Support,30,2,2+ years,3,1,No,6500,No
+1355,Research & Development,Research Manager,49,10,2+ years,2,1,Yes,8600,No
+1291,Research & Development,Research Manager,39,12,2+ years,2,3,No,12300,Yes
+85,Sales,Sales Representative,29,0,Under 2,2,1,No,3300,No
+1043,Research & Development,Research Manager,29,7,2+ years,2,1,No,11100,No
+584,Research & Development,Laboratory Technician,52,19,2+ years,1,4,No,7500,No
+1243,IT,Software Engineer,53,14,2+ years,2,2,No,9200,No
+301,IT,IT Support,29,1,Under 2,3,2,No,2800,Yes
+818,IT,Software Engineer,30,2,2+ years,4,1,Yes,5500,No
+1166,IT,IT Support,57,6,2+ years,2,3,No,6000,No
+1154,Operations,Operations Manager,36,10,2+ years,1,4,No,11400,No
+1392,Research & Development,Laboratory Technician,49,5,2+ years,3,4,No,4500,No
+754,Sales,Sales Executive,52,4,2+ years,4,3,No,5200,No
+980,Operations,Operations Analyst,53,13,2+ years,1,4,No,5900,No
+866,Research & Development,Laboratory Technician,38,5,2+ years,2,4,No,5000,No
+107,IT,IT Support,43,1,Under 2,4,4,No,7300,No
+395,Sales,Sales Executive,55,19,2+ years,3,3,Yes,10500,No
+1091,Research & Development,Laboratory Technician,55,17,2+ years,3,2,Yes,7100,No
+1189,Research & Development,Research Manager,43,17,2+ years,2,1,No,14400,No
+1027,Research & Development,Laboratory Technician,38,20,2+ years,4,3,No,10600,No
+363,Sales,Sales Representative,50,18,2+ years,4,4,Yes,9700,No
+546,Sales,Sales Representative,58,7,2+ years,3,4,Yes,5900,No
+349,Sales,Sales Representative,21,1,Under 2,3,1,No,5400,Yes
+734,IT,IT Support,31,10,2+ years,4,4,No,7300,No
+150,Sales,Sales Executive,22,0,Under 2,3,4,Yes,6800,No
+1307,IT,IT Support,45,5,2+ years,2,3,No,7800,No
+1140,IT,IT Support,40,4,2+ years,2,1,Yes,3600,No
+829,Research & Development,Laboratory Technician,55,11,2+ years,3,4,Yes,8900,No
+1051,IT,Software Engineer,32,4,2+ years,2,1,No,3900,No
+192,Operations,Operations Manager,55,1,Under 2,4,4,No,7800,No
+1230,Operations,Operations Analyst,51,4,2+ years,2,4,No,4200,No
+156,IT,Software Engineer,43,0,Under 2,1,2,No,5800,Yes
+816,IT,Software Engineer,39,19,2+ years,3,1,No,8500,No
+365,Research & Development,Research Scientist,55,20,2+ years,4,2,No,8900,No
+607,Research & Development,Research Scientist,60,12,2+ years,1,1,Yes,7100,Yes
+636,Sales,Sales Executive,44,2,2+ years,1,3,No,3200,No
+389,IT,IT Support,37,13,2+ years,4,2,No,10300,No
+229,IT,Software Engineer,37,1,Under 2,3,1,No,3200,No
+33,Sales,Sales Representative,40,1,Under 2,2,4,Yes,5400,Yes
+1340,Operations,Operations Analyst,52,4,2+ years,4,4,No,8300,No
+346,Operations,Operations Analyst,26,1,Under 2,4,2,Yes,7300,No
+1180,IT,IT Support,34,10,2+ years,2,1,No,7200,No
+741,IT,IT Support,59,14,2+ years,1,1,No,6800,No
+897,Research & Development,Laboratory Technician,35,17,2+ years,3,3,No,7300,No
+1269,Operations,Operations Manager,43,8,2+ years,2,2,No,8400,Yes
+719,Sales,Sales Executive,34,11,2+ years,4,1,Yes,9500,No
+1114,Sales,Sales Representative,38,9,2+ years,3,3,No,5600,No
+543,Sales,Sales Executive,52,14,2+ years,4,1,Yes,6900,No
+1208,Human Resources,HR Manager,52,7,2+ years,3,1,No,11900,Yes
+1104,IT,IT Support,28,3,2+ years,3,3,No,8000,No
+1268,Research & Development,Laboratory Technician,52,19,2+ years,3,4,No,11600,Yes
+1386,Sales,Sales Representative,42,13,2+ years,2,4,No,8300,Yes
+641,Human Resources,HR Specialist,40,14,2+ years,4,1,No,7400,No
+832,Sales,Sales Executive,60,14,2+ years,3,1,No,6700,No
+186,Human Resources,HR Specialist,22,1,Under 2,1,4,No,3900,No
+1115,IT,Software Engineer,35,14,2+ years,2,4,No,6800,Yes
+1384,Sales,Sales Executive,27,5,2+ years,1,4,Yes,5500,Yes
+649,Sales,Sales Representative,47,17,2+ years,4,3,Yes,10800,No
+467,Sales,Sales Executive,36,17,2+ years,2,3,No,11400,No
+721,Human Resources,HR Manager,43,20,2+ years,4,4,No,12600,No
+684,Research & Development,Laboratory Technician,28,5,2+ years,3,1,No,7900,No
+183,IT,Software Engineer,51,1,Under 2,4,2,Yes,6600,No
+1024,IT,Software Engineer,48,14,2+ years,4,1,No,9400,No
+353,Sales,Sales Representative,31,4,2+ years,3,2,No,6700,No
+714,Research & Development,Research Manager,28,3,2+ years,4,4,No,10200,No
+822,Sales,Sales Representative,35,8,2+ years,2,3,Yes,9300,No
+1198,IT,IT Support,44,13,2+ years,2,4,No,7000,No
+429,Research & Development,Laboratory Technician,53,11,2+ years,4,3,No,9100,No
+1282,Research & Development,Laboratory Technician,52,12,2+ years,3,1,No,9700,No
+1259,Human Resources,HR Specialist,48,13,2+ years,2,2,Yes,9000,No
+939,Operations,Operations Manager,49,14,2+ years,4,3,Yes,12300,No
+665,Human Resources,HR Specialist,40,9,2+ years,4,3,No,6400,No
+98,Research & Development,Laboratory Technician,42,1,Under 2,2,1,No,6800,No
+914,IT,Software Engineer,35,8,2+ years,4,2,No,8100,No
+567,Research & Development,Research Manager,54,2,2+ years,2,4,Yes,8600,No
+1176,Sales,Sales Representative,30,3,2+ years,3,3,Yes,4400,No
+722,Research & Development,Research Manager,40,18,2+ years,4,3,No,11400,No
+1284,Sales,Sales Executive,32,12,2+ years,4,4,Yes,8600,No
+735,Sales,Sales Representative,33,4,2+ years,3,2,No,4400,No
+520,Sales,Sales Executive,36,17,2+ years,2,3,No,11200,No
+936,Sales,Sales Representative,24,3,2+ years,3,2,No,6700,No
+1374,Research & Development,Laboratory Technician,50,15,2+ years,4,1,No,8800,No
+845,Research & Development,Research Manager,40,3,2+ years,3,2,Yes,7000,No
+599,Research & Development,Research Manager,59,17,2+ years,1,3,No,10400,No
+203,IT,Software Engineer,52,0,Under 2,4,3,No,3500,No
+1121,Research & Development,Research Scientist,27,7,2+ years,1,3,No,5300,No
+50,IT,Software Engineer,39,1,Under 2,3,4,No,4300,No
+371,IT,IT Support,49,6,2+ years,2,3,No,6700,No
+443,Research & Development,Laboratory Technician,58,17,2+ years,3,1,No,7000,No
+1255,Sales,Sales Executive,42,14,2+ years,4,2,No,9700,No
+885,IT,IT Support,43,10,2+ years,1,1,Yes,8000,No
+817,Operations,Operations Manager,49,17,2+ years,2,3,Yes,11300,No
+77,Operations,Operations Manager,50,0,Under 2,2,4,Yes,8300,No
+1135,Sales,Sales Representative,41,19,2+ years,3,4,No,7500,No
+944,Research & Development,Research Scientist,45,20,2+ years,3,4,No,10400,No
+1350,Human Resources,HR Manager,57,19,2+ years,4,1,No,11000,No
+1244,IT,IT Support,28,2,2+ years,2,3,No,6800,Yes
+82,Operations,Operations Analyst,37,1,Under 2,3,4,Yes,3700,Yes
+807,Human Resources,HR Specialist,44,11,2+ years,3,4,No,6300,No
+1247,Research & Development,Research Scientist,58,15,2+ years,3,1,No,7100,No
+739,Sales,Sales Executive,59,17,2+ years,3,4,No,11300,No
+489,Sales,Sales Representative,29,4,2+ years,2,2,No,3900,Yes
+1161,Human Resources,HR Specialist,41,4,2+ years,4,4,No,5400,No
+1324,Sales,Sales Representative,56,6,2+ years,3,3,No,5100,Yes
+202,Sales,Sales Representative,28,0,Under 2,3,4,No,4600,No
+221,Sales,Sales Executive,43,1,Under 2,3,2,Yes,3200,No
+87,Sales,Sales Executive,24,0,Under 2,3,1,No,3700,No
+784,Sales,Sales Executive,36,5,2+ years,3,4,Yes,6200,No
+1394,IT,IT Support,42,9,2+ years,3,2,No,9600,No
+770,Research & Development,Laboratory Technician,27,9,2+ years,4,2,No,5200,No
+1000,Sales,Sales Executive,42,18,2+ years,4,1,No,8800,No
+213,Human Resources,HR Specialist,22,1,Under 2,4,1,No,3100,No
+545,Sales,Sales Representative,54,3,2+ years,4,4,No,8200,No
+889,Operations,Operations Manager,48,17,2+ years,4,3,No,12100,No
+454,Operations,Operations Manager,48,13,2+ years,4,3,Yes,10600,No
+1014,Research & Development,Laboratory Technician,58,18,2+ years,3,4,Yes,11500,No
+498,Sales,Sales Executive,49,4,2+ years,2,2,No,5200,No
+995,Human Resources,HR Specialist,27,2,2+ years,3,3,No,3100,No
+208,Research & Development,Research Scientist,25,1,Under 2,3,4,No,5400,No
+27,IT,Software Engineer,36,0,Under 2,1,1,No,5800,Yes
+171,Sales,Sales Executive,46,0,Under 2,4,3,No,7400,No
+731,Sales,Sales Executive,29,4,2+ years,1,2,No,4200,No
+1193,Human Resources,HR Specialist,32,5,2+ years,3,1,No,7300,No
+1357,IT,Software Engineer,39,4,2+ years,4,4,No,4400,No
+1314,Research & Development,Laboratory Technician,34,6,2+ years,3,3,No,8000,No
+1041,Research & Development,Research Scientist,60,19,2+ years,2,1,No,11500,No
+516,Sales,Sales Representative,30,3,2+ years,3,4,No,6500,No
+1164,Sales,Sales Executive,49,12,2+ years,2,4,Yes,9100,No
+574,Sales,Sales Representative,52,12,2+ years,2,3,No,10600,No
+1320,Sales,Sales Executive,37,15,2+ years,3,3,No,8400,No
+117,Research & Development,Laboratory Technician,21,0,Under 2,2,3,No,4900,No
+864,Operations,Operations Analyst,51,9,2+ years,3,3,No,8300,No
+886,Operations,Operations Manager,46,3,2+ years,1,4,No,7400,No
+1013,Operations,Operations Analyst,53,20,2+ years,4,2,No,9100,No
+495,Research & Development,Laboratory Technician,34,9,2+ years,4,3,No,6900,No
+1221,Research & Development,Research Manager,52,15,2+ years,1,4,Yes,10000,No
+182,Research & Development,Laboratory Technician,22,0,Under 2,3,1,No,3300,No
+212,Human Resources,HR Specialist,58,0,Under 2,3,2,No,3900,No
+1071,Research & Development,Research Manager,38,16,2+ years,2,4,Yes,13500,No
+461,IT,Software Engineer,35,7,2+ years,1,1,No,7700,No
+597,Human Resources,HR Specialist,42,12,2+ years,1,3,No,5700,No
+998,Research & Development,Research Scientist,53,18,2+ years,4,3,No,8400,No
+345,Operations,Operations Manager,58,0,Under 2,4,2,No,8400,No
+873,Sales,Sales Executive,33,15,2+ years,3,3,No,7900,Yes
+956,Sales,Sales Representative,34,15,2+ years,3,4,No,8700,No
+232,Research & Development,Research Scientist,54,1,Under 2,4,1,No,7400,Yes
+524,Research & Development,Research Manager,31,13,2+ years,3,4,No,10000,No
+782,IT,Software Engineer,58,19,2+ years,4,4,No,9000,No
+84,Operations,Operations Analyst,44,1,Under 2,4,2,Yes,5200,No
+558,IT,IT Support,33,13,2+ years,2,1,Yes,5900,No
+700,Sales,Sales Executive,48,20,2+ years,3,4,No,9100,No
+1174,Research & Development,Research Manager,25,7,2+ years,1,2,No,11000,No
+315,Sales,Sales Executive,32,1,Under 2,4,2,No,6300,No
+931,Human Resources,HR Manager,44,12,2+ years,4,1,No,8700,No
+1109,Research & Development,Laboratory Technician,43,6,2+ years,2,1,No,5400,No
+256,Research & Development,Research Manager,24,0,Under 2,3,4,No,9300,No
+612,IT,IT Support,36,4,2+ years,4,1,Yes,5100,No
+898,Human Resources,HR Manager,35,16,2+ years,2,2,Yes,12300,No
+476,Operations,Operations Analyst,56,20,2+ years,1,4,No,11800,No
+965,Sales,Sales Executive,46,20,2+ years,2,4,No,10300,No
+211,Research & Development,Laboratory Technician,56,1,Under 2,4,3,Yes,3800,No
+1074,Operations,Operations Manager,47,7,2+ years,2,4,No,10300,No
+1345,Human Resources,HR Specialist,46,5,2+ years,1,1,No,5200,Yes
+1067,IT,Software Engineer,55,9,2+ years,3,2,No,7100,No
+241,Human Resources,HR Manager,39,1,Under 2,3,2,No,8100,No
+23,Research & Development,Research Manager,57,1,Under 2,3,2,No,9600,No
+671,Operations,Operations Manager,45,17,2+ years,4,3,No,14200,No
+565,Research & Development,Research Manager,50,14,2+ years,2,2,No,11000,Yes
+292,Research & Development,Research Scientist,41,0,Under 2,2,4,No,4700,No
+909,IT,IT Support,41,14,2+ years,1,4,No,11000,No
+422,Research & Development,Research Scientist,49,15,2+ years,4,3,No,6900,No
+1227,Research & Development,Laboratory Technician,57,18,2+ years,4,3,No,11300,No
+253,IT,IT Support,54,0,Under 2,4,1,No,3100,No
+823,Research & Development,Research Scientist,29,7,2+ years,4,2,No,9100,No
+1186,Sales,Sales Executive,28,2,2+ years,3,4,No,3400,No
+566,IT,Software Engineer,40,10,2+ years,4,4,No,6300,No
+1212,Human Resources,HR Manager,43,14,2+ years,4,2,Yes,10700,No
+145,Sales,Sales Executive,44,0,Under 2,1,1,No,7100,No
+718,Sales,Sales Executive,59,11,2+ years,4,3,Yes,10100,No
+510,Sales,Sales Representative,43,4,2+ years,4,3,No,8300,No
+397,Sales,Sales Representative,33,12,2+ years,4,2,No,6800,No
+801,Sales,Sales Executive,43,16,2+ years,4,4,No,10100,No
+1397,Sales,Sales Executive,36,10,2+ years,4,4,No,8600,No
+327,IT,IT Support,36,1,Under 2,3,4,Yes,3000,No
+802,IT,IT Support,42,15,2+ years,1,1,Yes,10700,No
+497,Research & Development,Research Manager,36,8,2+ years,2,1,No,11900,No
+329,IT,Software Engineer,29,1,Under 2,4,4,Yes,4500,No
+1286,Operations,Operations Analyst,32,4,2+ years,2,4,Yes,8300,No
+295,Sales,Sales Executive,26,0,Under 2,4,3,No,5000,Yes
+288,Operations,Operations Manager,25,0,Under 2,2,4,Yes,9900,Yes
+841,Sales,Sales Representative,47,14,2+ years,3,1,No,10000,No
+122,IT,Software Engineer,29,0,Under 2,3,3,No,2800,No
+137,Sales,Sales Executive,24,0,Under 2,3,1,Yes,5900,Yes
+428,Sales,Sales Executive,59,2,2+ years,3,2,No,4900,No
+639,Sales,Sales Executive,41,18,2+ years,2,4,No,10000,No
+1139,Human Resources,HR Specialist,27,4,2+ years,4,4,No,4200,No
+515,IT,IT Support,58,2,2+ years,4,1,No,7900,No
+154,Research & Development,Research Scientist,24,1,Under 2,1,4,No,4400,Yes
+1,Human Resources,HR Specialist,27,0,Under 2,4,2,Yes,7300,No
+615,Research & Development,Laboratory Technician,58,12,2+ years,3,4,No,10100,No
+279,Operations,Operations Manager,55,1,Under 2,3,3,Yes,7300,Yes
+660,Research & Development,Research Scientist,44,14,2+ years,4,2,No,7500,No
+959,Research & Development,Research Scientist,38,2,2+ years,1,2,No,5000,No
+1344,Operations,Operations Analyst,51,7,2+ years,4,4,No,4800,No
+863,Sales,Sales Representative,56,20,2+ years,4,1,No,11800,No
+1069,Research & Development,Laboratory Technician,45,15,2+ years,4,4,Yes,7100,No
+799,Research & Development,Laboratory Technician,58,18,2+ years,4,3,No,10200,No
+608,Operations,Operations Manager,50,8,2+ years,1,2,Yes,11900,No
+821,Sales,Sales Executive,34,10,2+ years,1,3,No,10000,No
+101,Sales,Sales Executive,24,1,Under 2,3,4,No,4900,Yes
+571,Operations,Operations Manager,44,8,2+ years,3,2,No,10200,No
+415,IT,IT Support,53,10,2+ years,2,1,Yes,7400,No
+869,Operations,Operations Analyst,47,5,2+ years,3,2,No,7000,No
+1108,Research & Development,Research Manager,42,18,2+ years,4,3,No,14700,No
+312,Sales,Sales Representative,34,0,Under 2,2,3,No,5400,Yes
+1318,Operations,Operations Manager,28,8,2+ years,3,1,Yes,10500,No
+340,Research & Development,Research Scientist,25,0,Under 2,4,1,Yes,7400,Yes
+1362,Sales,Sales Executive,56,4,2+ years,3,2,No,3700,Yes
+326,Research & Development,Research Manager,44,0,Under 2,3,3,No,5800,Yes
+767,Sales,Sales Representative,41,16,2+ years,3,2,No,11600,Yes
+342,Sales,Sales Representative,44,1,Under 2,1,1,Yes,3900,Yes
+1088,Research & Development,Laboratory Technician,58,12,2+ years,3,3,No,8200,No
+472,Operations,Operations Manager,41,12,2+ years,3,4,No,9600,No
+1368,Sales,Sales Executive,59,6,2+ years,4,2,No,5100,No
+743,IT,Software Engineer,51,5,2+ years,3,3,No,4900,No
+1092,Human Resources,HR Manager,35,3,2+ years,4,3,No,9600,No
+97,Human Resources,HR Specialist,52,1,Under 2,2,4,No,6600,No
+1365,Human Resources,HR Specialist,44,4,2+ years,1,2,No,7200,No
+1087,IT,IT Support,54,3,2+ years,1,1,No,7300,Yes
+1153,Sales,Sales Executive,23,3,2+ years,1,4,No,4900,Yes
+1393,Research & Development,Research Scientist,55,18,2+ years,1,3,No,10900,No
+1077,Human Resources,HR Manager,49,7,2+ years,1,1,No,12100,Yes
+725,Research & Development,Laboratory Technician,57,17,2+ years,2,2,No,10800,Yes
+407,Research & Development,Laboratory Technician,28,5,2+ years,1,2,No,4700,No
+35,Operations,Operations Manager,49,0,Under 2,4,3,Yes,9800,No
+455,IT,Software Engineer,37,17,2+ years,2,1,Yes,11600,No
+291,Research & Development,Research Scientist,43,0,Under 2,4,1,No,3300,No
+400,Sales,Sales Representative,49,16,2+ years,4,2,No,9500,No
+1047,Sales,Sales Representative,36,14,2+ years,2,1,No,9100,No
+815,IT,Software Engineer,37,15,2+ years,2,2,Yes,7900,Yes
+1296,Research & Development,Research Manager,49,19,2+ years,1,4,Yes,14000,No
+1034,Sales,Sales Representative,46,15,2+ years,3,1,Yes,7000,No
+170,Sales,Sales Executive,59,0,Under 2,3,4,Yes,5200,No
+1134,Operations,Operations Manager,42,19,2+ years,2,1,No,13600,Yes
+894,Sales,Sales Executive,38,7,2+ years,4,3,No,8600,No
+927,Research & Development,Research Scientist,59,17,2+ years,2,3,No,11500,No
+629,Sales,Sales Representative,49,18,2+ years,2,1,Yes,11900,Yes
+712,Research & Development,Laboratory Technician,42,19,2+ years,4,4,No,12400,No
+1253,Operations,Operations Manager,54,18,2+ years,4,3,No,12200,Yes
+606,Human Resources,HR Specialist,52,19,2+ years,4,2,No,9800,No
+1128,Operations,Operations Analyst,41,6,2+ years,3,1,No,7100,No
+247,IT,IT Support,53,0,Under 2,2,4,No,3200,No
+228,Human Resources,HR Manager,22,1,Under 2,4,3,No,8500,No
+937,Research & Development,Laboratory Technician,37,19,2+ years,4,3,No,11800,No
+466,Operations,Operations Manager,51,3,2+ years,1,2,No,7600,No
+194,IT,IT Support,45,1,Under 2,4,4,No,4300,No
+259,Sales,Sales Representative,47,1,Under 2,2,2,No,5900,Yes
+1113,Sales,Sales Representative,56,18,2+ years,3,4,No,9200,No
+1376,Sales,Sales Representative,36,2,2+ years,2,3,Yes,5800,No
+874,Human Resources,HR Specialist,44,6,2+ years,1,2,No,5000,Yes
+1338,Operations,Operations Manager,53,13,2+ years,3,2,No,13100,No
+130,Sales,Sales Representative,44,0,Under 2,4,2,No,7300,Yes
+1276,Sales,Sales Executive,46,11,2+ years,3,2,Yes,10100,No
+1064,Human Resources,HR Specialist,32,14,2+ years,3,2,No,10200,No
+702,Research & Development,Research Manager,37,16,2+ years,2,4,Yes,14500,No
+1336,Research & Development,Laboratory Technician,60,2,2+ years,3,1,No,3400,Yes
+935,IT,Software Engineer,48,18,2+ years,4,1,No,10700,No
+1125,IT,Software Engineer,34,3,2+ years,2,2,Yes,8200,No
+999,Research & Development,Research Manager,51,12,2+ years,2,1,No,9800,No
+699,Human Resources,HR Specialist,51,9,2+ years,3,2,No,7600,No
+523,Human Resources,HR Specialist,43,13,2+ years,3,1,No,10100,No
+382,Operations,Operations Manager,52,3,2+ years,3,2,No,10800,No
+1270,Research & Development,Laboratory Technician,53,20,2+ years,2,2,No,11400,No
+691,Sales,Sales Representative,50,11,2+ years,3,2,Yes,5800,Yes
+1054,Sales,Sales Executive,46,14,2+ years,3,1,No,6700,No
+573,Human Resources,HR Manager,60,6,2+ years,4,3,No,7600,No
+242,Human Resources,HR Specialist,23,0,Under 2,3,2,No,5900,No
+901,Human Resources,HR Specialist,43,6,2+ years,1,4,No,7000,No
+1118,Sales,Sales Representative,54,19,2+ years,2,1,No,8000,No
+539,Research & Development,Laboratory Technician,57,5,2+ years,2,3,Yes,8400,No
+1273,Research & Development,Laboratory Technician,46,18,2+ years,3,1,Yes,8700,No
+929,Operations,Operations Analyst,33,5,2+ years,4,1,No,5500,No
+440,Operations,Operations Analyst,57,12,2+ years,3,4,Yes,6300,No
+926,Sales,Sales Executive,39,18,2+ years,1,1,No,8200,No
+831,Operations,Operations Analyst,56,17,2+ years,3,4,No,7900,No
+1309,Research & Development,Research Scientist,54,10,2+ years,3,1,Yes,6300,No
+385,Operations,Operations Analyst,46,18,2+ years,2,3,Yes,7400,No
+705,Research & Development,Laboratory Technician,45,8,2+ years,3,3,Yes,7400,No
+991,Human Resources,HR Manager,50,20,2+ years,1,1,No,11200,No
+985,Research & Development,Research Scientist,49,15,2+ years,2,4,No,8200,No
+1172,Sales,Sales Representative,50,20,2+ years,1,2,No,12100,No
+24,Research & Development,Laboratory Technician,48,1,Under 2,4,2,Yes,6200,No
+661,Operations,Operations Analyst,42,20,2+ years,4,2,Yes,8100,No
+813,IT,IT Support,44,7,2+ years,3,3,No,7300,No
+332,IT,IT Support,46,0,Under 2,2,3,No,3700,Yes
+488,IT,IT Support,37,13,2+ years,4,2,No,9600,No
+70,Human Resources,HR Manager,34,0,Under 2,1,1,No,7600,Yes
+1327,IT,IT Support,59,5,2+ years,2,1,No,6500,No
+30,Research & Development,Research Manager,51,0,Under 2,4,1,Yes,9800,No
+374,Research & Development,Research Manager,47,10,2+ years,4,1,Yes,13000,No
+406,Research & Development,Laboratory Technician,37,17,2+ years,2,3,Yes,11800,No
+99,Research & Development,Laboratory Technician,41,1,Under 2,4,1,No,5400,No
+1295,Sales,Sales Representative,50,16,2+ years,2,1,No,9500,No
+789,Sales,Sales Representative,40,13,2+ years,4,1,Yes,7200,Yes
+1372,Research & Development,Laboratory Technician,57,15,2+ years,3,3,Yes,6600,No
+1187,Sales,Sales Executive,22,4,2+ years,2,1,No,8000,No
+298,Operations,Operations Analyst,56,0,Under 2,2,4,No,7200,No
+768,Sales,Sales Representative,58,7,2+ years,3,2,Yes,6100,Yes
+865,Sales,Sales Executive,39,5,2+ years,2,3,No,7800,Yes
+672,Research & Development,Laboratory Technician,51,13,2+ years,4,4,No,9900,No
+270,IT,IT Support,29,0,Under 2,3,4,No,4500,No
+547,Sales,Sales Executive,57,18,2+ years,3,2,No,10100,No
+1183,Operations,Operations Analyst,33,4,2+ years,3,4,Yes,8200,No
+1059,Research & Development,Laboratory Technician,34,9,2+ years,3,1,Yes,6800,No
+1065,Sales,Sales Executive,34,8,2+ years,1,2,No,6000,No
+1210,Operations,Operations Analyst,48,18,2+ years,3,2,No,9000,No
+947,Sales,Sales Representative,54,18,2+ years,3,4,No,10600,No
+674,IT,IT Support,47,8,2+ years,4,4,No,9200,No
+617,Research & Development,Laboratory Technician,51,19,2+ years,2,3,No,10700,No
+379,Operations,Operations Manager,31,8,2+ years,4,4,No,8600,No
+514,Sales,Sales Representative,40,10,2+ years,4,2,No,5700,No
+464,Sales,Sales Representative,51,12,2+ years,1,2,No,9900,No
+512,Research & Development,Research Scientist,50,9,2+ years,4,4,Yes,7600,No
+216,Sales,Sales Representative,30,1,Under 2,3,2,No,5400,Yes
+1260,IT,Software Engineer,58,3,2+ years,2,2,No,4200,No
+579,Research & Development,Research Scientist,39,11,2+ years,3,2,Yes,5600,No
+828,IT,Software Engineer,60,11,2+ years,3,1,Yes,8500,No
+195,Research & Development,Research Scientist,48,1,Under 2,3,3,No,6300,No
+169,Sales,Sales Executive,42,1,Under 2,4,4,No,5500,No
+462,Operations,Operations Manager,47,17,2+ years,4,4,Yes,10200,No
+293,IT,IT Support,45,1,Under 2,3,3,No,4300,No
+266,Research & Development,Research Scientist,54,1,Under 2,2,2,No,6100,No
+1055,Human Resources,HR Manager,41,10,2+ years,3,3,Yes,10600,No
+450,Operations,Operations Manager,30,5,2+ years,3,1,Yes,10400,No
+258,Sales,Sales Executive,24,1,Under 2,2,1,No,6600,Yes
+402,Sales,Sales Executive,52,10,2+ years,4,1,No,5700,No
+1170,Sales,Sales Executive,51,19,2+ years,4,3,No,11000,No
+1010,Operations,Operations Manager,34,4,2+ years,1,2,No,9600,No
+979,IT,Software Engineer,47,10,2+ years,3,3,Yes,7000,No
+198,Human Resources,HR Manager,46,1,Under 2,2,1,Yes,10000,No
+1257,Sales,Sales Executive,59,4,2+ years,1,1,No,3800,No
+749,IT,Software Engineer,60,4,2+ years,4,1,Yes,4100,No
+1106,Operations,Operations Manager,38,9,2+ years,4,1,No,11000,No
+662,Research & Development,Research Scientist,40,11,2+ years,4,4,Yes,6400,No
+263,Sales,Sales Executive,22,0,Under 2,1,4,No,4200,Yes
+527,Research & Development,Research Scientist,39,20,2+ years,2,4,Yes,12400,Yes
+962,Research & Development,Laboratory Technician,38,11,2+ years,1,3,No,8700,Yes
+976,Research & Development,Research Manager,55,17,2+ years,4,1,No,10600,No
+638,Research & Development,Research Manager,51,19,2+ years,1,2,No,10600,No
+2,Research & Development,Research Manager,22,0,Under 2,1,2,No,7100,Yes
+1305,Human Resources,HR Specialist,50,17,2+ years,3,4,No,7300,No
+1236,Sales,Sales Executive,48,14,2+ years,1,4,No,8300,No
+276,IT,IT Support,44,1,Under 2,4,3,No,6200,No
+902,IT,IT Support,43,13,2+ years,3,4,No,8100,No
+1100,Sales,Sales Representative,42,20,2+ years,4,1,No,10800,No
+851,Research & Development,Research Manager,33,9,2+ years,3,1,No,10600,No
+952,Research & Development,Research Scientist,47,2,2+ years,4,2,No,5500,No
+975,Operations,Operations Analyst,24,6,2+ years,3,1,No,5500,No
+231,Operations,Operations Manager,30,0,Under 2,2,4,No,7200,No
+136,Operations,Operations Analyst,28,0,Under 2,4,3,No,3600,No
+860,Research & Development,Research Manager,32,2,2+ years,2,3,No,6400,No
+189,Operations,Operations Analyst,43,1,Under 2,4,3,No,3600,No
+457,Research & Development,Research Scientist,40,11,2+ years,2,1,Yes,7700,No
+715,Operations,Operations Analyst,27,4,2+ years,1,3,No,5500,Yes
+31,Sales,Sales Representative,36,0,Under 2,4,1,No,3500,Yes
+206,Sales,Sales Representative,22,0,Under 2,4,2,No,7000,No
+324,IT,Software Engineer,26,1,Under 2,4,4,No,4600,No
+348,Human Resources,HR Manager,36,0,Under 2,4,3,No,8700,No
+1076,IT,IT Support,33,6,2+ years,2,4,No,6100,Yes
+1226,Research & Development,Research Manager,50,13,2+ years,4,4,No,9900,No
+773,Research & Development,Research Scientist,46,9,2+ years,3,1,Yes,8600,No
+1105,Research & Development,Research Scientist,47,8,2+ years,3,4,Yes,6300,No
+96,Sales,Sales Representative,32,0,Under 2,4,3,No,6800,No
+835,Operations,Operations Manager,44,18,2+ years,2,4,Yes,14300,No
+296,Research & Development,Research Manager,49,1,Under 2,1,1,Yes,10300,No
+71,IT,IT Support,31,0,Under 2,3,1,No,3400,No
+964,Sales,Sales Executive,31,6,2+ years,3,3,Yes,5700,No
+1377,Research & Development,Research Manager,37,3,2+ years,3,3,Yes,11300,No
+680,Research & Development,Research Scientist,48,8,2+ years,3,3,No,5800,No
+53,Research & Development,Research Manager,39,0,Under 2,3,2,No,8200,No
+59,Research & Development,Research Manager,36,0,Under 2,4,4,No,7800,No
+658,Sales,Sales Representative,40,20,2+ years,4,2,No,10400,No
+1274,Research & Development,Research Scientist,42,4,2+ years,2,3,No,3600,No
+544,IT,Software Engineer,43,17,2+ years,4,4,Yes,10000,Yes
+765,Operations,Operations Analyst,57,16,2+ years,2,3,Yes,9600,Yes
+1281,Sales,Sales Representative,44,15,2+ years,4,3,No,7100,No
+827,Sales,Sales Executive,30,5,2+ years,4,3,Yes,7900,No
+627,Sales,Sales Executive,38,4,2+ years,3,1,No,6800,No
+418,Research & Development,Laboratory Technician,43,17,2+ years,3,4,Yes,8100,No
+1019,Research & Development,Research Scientist,45,15,2+ years,3,4,No,7900,No
+62,Sales,Sales Representative,34,1,Under 2,2,4,No,6000,Yes
+333,Research & Development,Laboratory Technician,26,1,Under 2,3,4,No,7000,No
+225,Sales,Sales Executive,44,0,Under 2,3,3,No,4100,No
+748,Research & Development,Laboratory Technician,30,6,2+ years,1,1,No,5500,No
+372,Research & Development,Research Scientist,33,9,2+ years,1,2,Yes,5700,No
+1370,Research & Development,Research Scientist,26,3,2+ years,2,4,No,5600,No
+311,IT,IT Support,39,0,Under 2,2,1,No,3200,No
+1063,Operations,Operations Analyst,59,12,2+ years,2,2,No,7400,Yes
+358,Research & Development,Laboratory Technician,54,4,2+ years,2,1,No,4000,Yes
+354,Research & Development,Research Scientist,37,4,2+ years,2,4,No,5500,No
+859,Research & Development,Research Scientist,38,19,2+ years,4,4,No,8700,No
+323,Operations,Operations Manager,56,0,Under 2,3,2,No,8900,Yes
+850,Sales,Sales Representative,25,4,2+ years,4,2,Yes,8200,No
+1265,Operations,Operations Analyst,43,19,2+ years,1,3,No,11800,No

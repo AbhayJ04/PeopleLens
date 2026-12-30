@@ -1,0 +1,1 @@
+CREATE TABLE employees (EmployeeID INTEGER PRIMARY KEY, Department TEXT NOT NULL, JobRole TEXT NOT NULL, Age INTEGER, TenureYears INTEGER, TenureBand TEXT, JobSatisfaction INTEGER, WorkLifeBalance INTEGER, Overtime TEXT, MonthlyIncome INTEGER, Attrition TEXT CHECK(Attrition IN ('Yes','No')));
