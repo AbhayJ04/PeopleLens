@@ -10,8 +10,8 @@ Portfolio case study: measure attrition by department, tenure, satisfaction and 
 4. Publish the report and add its public URL and screenshots to this README. Upload the project to GitHub.
 
 ## Project links
-- Live Power BI report: add your public report URL after publishing.
-- GitHub repository: add your repository URL after upload.
+- Live Power BI report: https://public.tableau.com/app/profile/abhaykumar.jha/viz/PeopleLens/Dashboard2
+- GitHub repository: https://github.com/AbhayJ04/PeopleLens
 
 ## Data dictionary
 EmployeeID: unique synthetic ID; Department and JobRole: category; Age: years; TenureYears: completed years; TenureBand: under 2 or 2+; JobSatisfaction and WorkLifeBalance: ordinal 1–4 (low to high); Overtime: Yes/No; MonthlyIncome: illustrative monetary units, not a real currency; Attrition: Yes/No exit status. One record per employee; no observation dates, so this is an exit share, not annual turnover.
